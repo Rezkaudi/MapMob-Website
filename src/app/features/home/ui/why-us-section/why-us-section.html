@@ -1,0 +1,39 @@
+<section
+  aria-labelledby="why-us-heading"
+  class="site-container-narrow flex flex-col gap-10 xl:flex-row xl:items-center xl:justify-between xl:gap-8"
+>
+  <div class="flex flex-col gap-6 xl:w-[476px] xl:shrink-0 xl:gap-10">
+    <h2
+      id="why-us-heading"
+      class="text-2xl font-medium text-primary sm:text-[32px] xl:flex xl:h-[38px] xl:items-center xl:leading-[26px]"
+    >
+      <span class="whitespace-pre text-black">لماذا </span>نحن؟
+    </h2>
+    <p class="text-lg leading-9 text-black sm:text-xl sm:leading-10">
+      كل ما تحتاجه لاكتشاف المكان المناسب أينما تكون،<br class="hidden sm:inline" />
+      خطوات بسيطة لتصل إلى وجهتك بدون إضاعة وقت
+    </p>
+  </div>
+
+  <ul class="flex flex-col gap-4 xl:h-[336px] xl:w-[602px] xl:shrink-0">
+    @for (reason of reasons; track reason.title; let isMiddle = $odd) {
+      <li
+        class="flex w-full items-center gap-3 rounded-3xl bg-white py-5 ps-6 pe-5 shadow-[0_4px_24px_0_rgba(0,0,0,0.12)] xl:w-[540px]"
+        [class.xl:self-start]="isMiddle"
+        [class.xl:self-end]="!isMiddle"
+      >
+        <img
+          [src]="reason.iconUrl"
+          alt=""
+          width="60"
+          height="60"
+          class="size-12 shrink-0 sm:size-[60px]"
+        />
+        <div class="flex min-w-0 flex-col gap-2">
+          <h3 class="text-base leading-[25px] font-bold text-primary">{{ reason.title }}</h3>
+          <p class="text-base leading-[25px] text-black">{{ reason.description }}</p>
+        </div>
+      </li>
+    }
+  </ul>
+</section>

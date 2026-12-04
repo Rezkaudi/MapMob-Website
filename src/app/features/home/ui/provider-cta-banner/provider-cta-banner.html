@@ -1,0 +1,29 @@
+<section
+  aria-labelledby="provider-cta-heading"
+  class="site-container-narrow relative isolate overflow-hidden rounded-3xl bg-[linear-gradient(90deg,#2563EB_0%,#0EA5E9_100%)] p-8 shadow-[0_20px_25px_-5px_rgba(5,131,236,0.20),0_8px_10px_-6px_rgba(5,131,236,0.20)] sm:p-12 lg:h-[168px]"
+>
+  <div
+    class="absolute -right-10 -bottom-10 -z-10 size-60 rounded-full bg-white/10 blur-[40px]"
+  ></div>
+  <div class="absolute -top-10 -left-10 -z-10 size-60 rounded-full bg-sky-300/20 blur-[24px]"></div>
+
+  <div
+    class="flex flex-col items-center gap-6 text-center md:flex-row md:justify-between md:text-start"
+  >
+    <div class="flex max-w-[576px] flex-col gap-3 pt-0.5">
+      <h2 id="provider-cta-heading" class="text-2xl leading-9 font-bold text-white sm:text-[28px]">
+        عندك محل أو خدمة؟خلي الناس توصلك
+      </h2>
+      <p class="text-base leading-[26px] text-cta-text">
+        سجل مكانك على MapMob ليظهر لكل من بالقرب منك.
+      </p>
+    </div>
+    <a
+      [attr.href]="joinUrl"
+      class="flex shrink-0 items-center justify-center gap-2 rounded-full border border-white/30 bg-white/15 px-6 py-3.5 font-cairo text-base leading-6 font-bold text-white backdrop-blur-[4px] transition-colors hover:bg-white/25"
+    >
+      انضم إلينا كمقدم خدمة
+      <img src="/icons/arrow-left.svg" alt="" width="16" height="16" class="size-4" />
+    </a>
+  </div>
+</section>

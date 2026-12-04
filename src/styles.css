@@ -1,3 +1,95 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+@import '@fontsource/tajawal/arabic-400.css';
+@import '@fontsource/tajawal/arabic-500.css';
+@import '@fontsource/tajawal/arabic-700.css';
+@import '@fontsource/tajawal/latin-400.css';
+@import '@fontsource/tajawal/latin-500.css';
+@import '@fontsource/tajawal/latin-700.css';
+@import '@fontsource/cairo/arabic-400.css';
+@import '@fontsource/cairo/arabic-500.css';
+@import '@fontsource/cairo/arabic-600.css';
+@import '@fontsource/cairo/arabic-700.css';
+@import '@fontsource/cairo/latin-400.css';
+@import '@fontsource/cairo/latin-700.css';
+@import '@fontsource/almarai/latin-700.css';
+@import '@fontsource/plus-jakarta-sans/latin-400.css';
+@import '@fontsource/plus-jakarta-sans/latin-700.css';
+
+@theme {
+  --font-sans: 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-cairo: 'Cairo', 'Tajawal', system-ui, sans-serif;
+  --font-brand: 'Almarai', 'Tajawal', system-ui, sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --color-primary: #0583ec;
+  --color-primary-hover: #0470cc;
+  --color-accent: #f59e0b;
+  --color-accent-hover: #d98b06;
+  --color-ink: #0f172a;
+  --color-ink-soft: #1e293b;
+  --color-field-text: #111c2d;
+  --color-muted: #64748b;
+  --color-page: #f8fafc;
+  --color-chip: #e7e7e7;
+  --color-chip-hover: #d9d9d9;
+  --color-story-ring: #cbd5e1;
+  --color-pager-idle: #d5d4d4;
+  --color-store-badge: #1c1b1b;
+  --color-store-badge-text: #fcf9f8;
+  --color-cta-text: #e0f2fe;
+  --color-footer: #0f172a;
+}
+
+/* Content widths from the design: 1270px for most sections, 1110px for the narrow ones. */
+@utility site-container {
+  width: min(100% - 2.5rem, 1270px);
+  margin-inline: auto;
+}
+
+@utility site-container-narrow {
+  width: min(100% - 2.5rem, 1110px);
+  margin-inline: auto;
+}
+
+/* A full-width scroller whose first item lines up with site-container. Relative so sr-only text inside stays clipped. */
+@utility bleed-scroller {
+  position: relative;
+  padding-inline: max(1.25rem, (100% - 1270px) / 2);
+  scroll-padding-inline: max(1.25rem, (100% - 1270px) / 2);
+}
+
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

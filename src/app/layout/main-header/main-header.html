@@ -1,0 +1,111 @@
+<header class="relative pt-4 lg:pt-[23px]">
+  <div class="site-container flex h-11 items-center justify-between">
+    <nav aria-label="القائمة الرئيسية" class="hidden lg:block">
+      <ul class="flex items-center gap-6">
+        @for (link of navLinks; track link.label; let isFirst = $first) {
+          <li>
+            <a
+              routerLink="/"
+              [fragment]="link.fragment ?? undefined"
+              [attr.aria-current]="isFirst ? 'page' : null"
+              class="group flex min-w-[52px] flex-col items-center gap-[5px] rounded font-cairo text-sm font-medium text-ink"
+            >
+              <span>{{ link.label }}</span>
+              <span
+                class="h-0.5 w-full origin-center scale-x-0 rounded-full bg-primary transition-transform duration-200 group-hover:scale-x-100"
+              ></span>
+            </a>
+          </li>
+        }
+      </ul>
+    </nav>
+
+    <app-brand-logo variant="header" />
+
+    <div class="hidden items-center gap-[60px] lg:flex">
+      <span class="flex items-end gap-0.5 text-ink" dir="ltr">
+        <img src="/icons/language.svg" alt="" width="20" height="20" class="size-5" />
+        <span class="font-cairo text-sm leading-[26px] font-medium opacity-90">عربي</span>
+        <span appMaskIcon="/icons/chevron-down.svg" [iconSize]="16" class="mb-1"></span>
+      </span>
+      <div class="flex items-center gap-6">
+        <a
+          routerLink="/"
+          [fragment]="accountFragment"
+          class="rounded font-cairo text-sm font-medium text-ink transition-colors hover:text-primary"
+          >تسجيل دخول</a
+        >
+        <a
+          routerLink="/"
+          [fragment]="accountFragment"
+          class="flex items-center justify-center rounded-[40px] border border-primary px-2.5 py-2 font-cairo text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
+          >إنشاء حساب</a
+        >
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="relative grid size-11 place-items-center rounded-full bg-white/80 shadow-sm backdrop-blur lg:hidden"
+      aria-controls="main-menu"
+      [attr.aria-expanded]="isMenuOpen()"
+      [attr.aria-label]="isMenuOpen() ? 'إغلاق القائمة' : 'فتح القائمة'"
+      (click)="toggleMenu()"
+    >
+      <span class="flex w-5 flex-col gap-[5px]" aria-hidden="true">
+        <span
+          class="h-0.5 rounded-full bg-ink transition-transform duration-200"
+          [class.translate-y-[7px]]="isMenuOpen()"
+          [class.rotate-45]="isMenuOpen()"
+        ></span>
+        <span
+          class="h-0.5 rounded-full bg-ink transition-opacity duration-200"
+          [class.opacity-0]="isMenuOpen()"
+        ></span>
+        <span
+          class="h-0.5 rounded-full bg-ink transition-transform duration-200"
+          [class.-translate-y-[7px]]="isMenuOpen()"
+          [class.-rotate-45]="isMenuOpen()"
+        ></span>
+      </span>
+    </button>
+  </div>
+
+  <div
+    id="main-menu"
+    class="site-container absolute inset-x-0 top-full z-40 mt-3 rounded-3xl bg-white p-5 shadow-[0_6px_50px_0_rgba(0,0,0,0.12)] lg:hidden"
+    [hidden]="!isMenuOpen()"
+  >
+    <nav aria-label="قائمة الصفحة">
+      <ul class="flex flex-col">
+        @for (link of navLinks; track link.label) {
+          <li>
+            <a
+              routerLink="/"
+              [fragment]="link.fragment ?? undefined"
+              class="block rounded-xl px-3 py-3 font-cairo text-base font-medium text-ink hover:bg-page"
+              (click)="closeMenu()"
+              >{{ link.label }}</a
+            >
+          </li>
+        }
+      </ul>
+    </nav>
+    <div class="mt-4 flex items-center gap-3 border-t border-chip pt-4">
+      <a
+        routerLink="/"
+        [fragment]="accountFragment"
+        class="flex-1 rounded-[40px] border border-primary py-2.5 text-center font-cairo text-sm font-semibold text-primary"
+        (click)="closeMenu()"
+        >إنشاء حساب</a
+      >
+      <a
+        routerLink="/"
+        [fragment]="accountFragment"
+        class="flex-1 rounded-[40px] bg-primary py-2.5 text-center font-cairo text-sm font-semibold text-white"
+        (click)="closeMenu()"
+        >تسجيل دخول</a
+      >
+    </div>
+  </div>
+</header>

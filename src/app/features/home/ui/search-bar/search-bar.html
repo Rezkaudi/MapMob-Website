@@ -1,0 +1,63 @@
+<form
+  role="search"
+  [formGroup]="form"
+  (ngSubmit)="submit()"
+  class="flex w-full max-w-[896px] flex-col gap-1 rounded-[28px] border border-black/8 bg-white p-2 shadow-[0_6px_50px_0_rgba(0,0,0,0.12)] lg:h-16 lg:flex-row lg:items-center lg:rounded-[120px]"
+>
+  <label class="flex h-12 min-w-0 flex-1 items-center rounded-lg px-4 py-1">
+    <span class="sr-only">ما الذي تبحث عنه؟</span>
+    <input
+      type="search"
+      formControlName="query"
+      placeholder="ما الذي تبحث عنه؟ (مطعم، مقهى، صيدلية...)"
+      enterkeyhint="search"
+      class="w-full min-w-0 bg-transparent py-0.5 text-base text-field-text outline-none placeholder:text-muted"
+    />
+  </label>
+
+  <div class="grid grid-cols-2 gap-1 border-t border-black/8 pt-1 lg:contents lg:border-0 lg:pt-0">
+    <div class="relative flex h-12 items-center rounded-3xl lg:w-[150px] lg:shrink-0">
+      <select
+        formControlName="categoryId"
+        aria-label="التصنيف"
+        class="h-full w-full cursor-pointer appearance-none truncate rounded-3xl bg-transparent ps-10 pe-2 text-sm leading-[15px] font-medium text-field-text"
+      >
+        <option [value]="anyValue">جميع التصنيفات</option>
+        @for (category of categories(); track category.id) {
+          <option [value]="category.id">{{ category.name }}</option>
+        }
+      </select>
+      <span
+        appMaskIcon="/icons/chevron-down.svg"
+        [iconSize]="16"
+        class="pointer-events-none absolute start-4 text-ink"
+      ></span>
+    </div>
+
+    <div class="relative flex h-12 items-center rounded-3xl lg:w-32 lg:shrink-0">
+      <select
+        formControlName="governorate"
+        aria-label="المحافظة"
+        class="h-full w-full cursor-pointer appearance-none truncate rounded-3xl bg-transparent ps-10 pe-2 text-sm leading-[15px] font-medium text-field-text"
+      >
+        <option [value]="anyValue">المحافظة</option>
+        @for (governorate of governorates(); track governorate) {
+          <option [value]="governorate">{{ governorate }}</option>
+        }
+      </select>
+      <span
+        appMaskIcon="/icons/chevron-down.svg"
+        [iconSize]="16"
+        class="pointer-events-none absolute start-4 text-ink"
+      ></span>
+    </div>
+  </div>
+
+  <button
+    type="submit"
+    class="flex h-11 shrink-0 items-center justify-center gap-1 rounded-[40px] bg-primary px-9 py-2 text-sm leading-5 font-medium text-white shadow-[0_1px_2px_0_rgba(0,0,0,0.05)] transition-colors hover:bg-primary-hover active:bg-primary-hover lg:w-[118px]"
+  >
+    <img src="/icons/search.svg" alt="" width="24" height="24" class="size-6" />
+    ابحث
+  </button>
+</form>

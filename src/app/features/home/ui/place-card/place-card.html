@@ -1,0 +1,45 @@
+<article class="relative isolate h-[360px] overflow-hidden rounded-[32px] bg-ink">
+  <img [ngSrc]="place().imageUrl" alt="" fill class="-z-20 object-cover" />
+  <div
+    class="absolute inset-0 -z-10 rounded-3xl bg-[linear-gradient(180deg,rgba(0,0,0,0)_1.25%,rgba(0,0,0,0.9)_50.43%)] opacity-40"
+  ></div>
+
+  <button
+    type="button"
+    class="absolute end-3.5 top-3.5 grid size-10 place-items-center rounded-full border border-white/10 backdrop-blur-[8px] transition-colors"
+    [class]="isFavorite() ? 'bg-accent' : 'bg-white/10 hover:bg-white/25'"
+    [attr.aria-label]="'إضافة ' + place().name + ' إلى المفضلة'"
+    [attr.aria-pressed]="isFavorite()"
+    (click)="favoriteToggled.emit(place().id)"
+  >
+    <img src="/icons/heart.svg" alt="" width="40" height="40" class="size-10" />
+  </button>
+
+  <div
+    class="absolute inset-x-0 bottom-0 flex h-[198px] flex-col justify-between rounded-b-[32px] border border-white/10 bg-white/10 px-3.5 pt-2 pb-3.5 backdrop-blur-[10px]"
+  >
+    <div class="flex flex-col gap-4">
+      <div class="flex items-center justify-between gap-2">
+        <h3 class="truncate font-cairo text-base font-bold text-white">{{ place().name }}</h3>
+        <span
+          class="flex h-6 shrink-0 items-center rounded-xl bg-accent px-3 font-cairo text-xs leading-none font-bold text-white"
+          >{{ place().categoryLabel }}</span
+        >
+      </div>
+      <div class="flex flex-col gap-3 font-cairo text-xs leading-5 text-white/80">
+        <p class="line-clamp-2 h-10">{{ place().description }}</p>
+        <p class="flex items-center gap-1">
+          <img
+            src="/icons/location-white.svg"
+            alt=""
+            width="16"
+            height="16"
+            class="size-4 shrink-0"
+          />
+          <span class="truncate">{{ place().address }}</span>
+        </p>
+      </div>
+    </div>
+    <app-discover-link [subject]="place().name" />
+  </div>
+</article>

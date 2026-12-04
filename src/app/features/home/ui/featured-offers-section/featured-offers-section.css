@@ -1,0 +1,11 @@
+/* Tailwind has no enter keyframes; this fades a new offer card in. */
+.offer-enter {
+  animation: offer-enter 350ms ease-out;
+}
+
+@keyframes offer-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}

@@ -1,0 +1,23 @@
+<section aria-labelledby="stats-heading" class="relative isolate overflow-x-clip py-6 lg:h-[136px]">
+  <h2 id="stats-heading" class="sr-only">MapMob بالأرقام</h2>
+  <svg class="absolute size-0" aria-hidden="true">
+    <filter id="torn-paper-edge" x="-2%" y="-20%" width="104%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="7" />
+      <feDisplacementMap in="SourceGraphic" scale="14" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+  <div
+    class="absolute -inset-x-2 inset-y-0 -z-10 bg-accent/12 [filter:url(#torn-paper-edge)]"
+  ></div>
+
+  <dl class="site-container-narrow grid grid-cols-2 gap-y-4 lg:flex lg:justify-between">
+    @for (stat of stats(); track stat.label) {
+      <div
+        class="flex flex-col-reverse items-center gap-2 font-cairo text-xl leading-10 font-bold text-accent sm:text-2xl lg:w-[135px]"
+      >
+        <dt>{{ stat.label }}</dt>
+        <dd dir="ltr">{{ stat.value }}</dd>
+      </div>
+    }
+  </dl>
+</section>

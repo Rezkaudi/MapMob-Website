@@ -1,0 +1,70 @@
+<section aria-labelledby="hero-heading" class="relative isolate overflow-hidden lg:h-[773px]">
+  <!-- Taller than the section on small screens, so the stock credit at the map's bottom edge is cropped as on desktop. -->
+  <div class="absolute inset-x-0 top-0 -z-20 h-[112%] lg:h-full">
+    <img ngSrc="/images/home/hero-map.webp" alt="" fill priority class="object-cover" />
+  </div>
+  <div
+    class="absolute inset-x-0 top-0 -z-10 h-[calc(100%-200px)] bg-[linear-gradient(178deg,rgba(255,255,255,0.92)_71.82%,rgba(255,255,255,0.12)_97.98%)] lg:h-[580px]"
+  ></div>
+
+  <img
+    src="/images/home/hero-curly-arrow.webp"
+    alt=""
+    width="166"
+    height="156"
+    class="pointer-events-none absolute top-[210.5px] left-[calc(50%-427.5px)] hidden w-[166px] select-none xl:block"
+  />
+
+  <div class="site-container flex flex-col items-center gap-8 pt-[120px] lg:pt-[158px]">
+    <div class="flex w-full max-w-[571px] flex-col items-center gap-6 text-center">
+      <h1
+        id="hero-heading"
+        class="w-full max-w-[511px] text-[34px] leading-[52px] font-medium text-ink sm:text-[42px] sm:leading-[66px] lg:text-[50px]"
+      >
+        <span class="block lg:h-[74px] lg:leading-[80px]">اكتشف أفضل الأماكن</span>&ngsp;
+        <span class="block lg:h-[74px] lg:leading-[80px]">من حولك</span>
+      </h1>
+      <p class="text-base leading-6 font-medium text-muted lg:h-[29px]">
+        مطاعم ،مقاهي ،صيدليات،ومتاجر قريبة منك كلها في مكان واحد وبأدق التفاصيل.
+      </p>
+    </div>
+    <app-search-bar
+      class="w-full max-w-[896px]"
+      [categories]="categories()"
+      [governorates]="governorates()"
+      (searched)="searched.emit($event)"
+    />
+  </div>
+
+  <div
+    aria-hidden="true"
+    class="relative h-[260px] lg:absolute lg:inset-x-0 lg:top-[473px] lg:h-[300px]"
+  >
+    @for (pin of pins; track pin.imageUrl) {
+      <div
+        class="absolute size-11 sm:size-[60px]"
+        [style.left.%]="(pin.left / frameWidth) * 100"
+        [style.top.px]="pin.top"
+      >
+        <img
+          src="/icons/map-pin-tip.svg"
+          alt=""
+          width="27"
+          height="27"
+          class="absolute -bottom-[13px] left-1/2 size-[20px] -translate-x-1/2 sm:-bottom-[17px] sm:size-[27px]"
+        />
+        <div
+          class="relative size-full rounded-full border-[3px] border-white bg-white/95 shadow-[0_20px_25px_-5px_rgba(0,0,0,0.10),0_8px_10px_-6px_rgba(0,0,0,0.10)]"
+        >
+          <img
+            [ngSrc]="pin.imageUrl"
+            alt=""
+            width="108"
+            height="108"
+            class="size-full rounded-full object-cover"
+          />
+        </div>
+      </div>
+    }
+  </div>
+</section>

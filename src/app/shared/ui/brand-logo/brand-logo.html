@@ -1,0 +1,17 @@
+<a
+  routerLink="/"
+  aria-label="MapMob - الصفحة الرئيسية"
+  dir="ltr"
+  class="inline-flex items-center rounded-lg"
+>
+  <img [src]="markUrl()" alt="" width="43" height="43" class="size-[43px] shrink-0" />
+  @if (isFooter()) {
+    <span class="-ms-[6.8px] font-cairo text-[32px] leading-[60px] font-bold text-white"
+      >MapMob</span
+    >
+  } @else {
+    <span class="-ms-[4.8px] font-brand text-[32px] leading-[36px] font-bold text-primary"
+      >MapMob</span
+    >
+  }
+</a>

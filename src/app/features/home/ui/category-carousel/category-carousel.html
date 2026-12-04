@@ -1,0 +1,76 @@
+<section aria-labelledby="categories-heading">
+  <div class="site-container flex h-10 items-center justify-between">
+    <h2 id="categories-heading" class="text-2xl leading-[38px] font-medium text-ink sm:text-[32px]">
+      الفئات
+    </h2>
+    <div class="flex items-center gap-6">
+      <button
+        type="button"
+        aria-label="الفئات السابقة"
+        class="grid size-10 place-items-center rounded-full transition-colors"
+        [class]="
+          scroller.room().canScrollTowardStart
+            ? 'bg-accent text-white hover:bg-accent-hover'
+            : 'bg-chip text-black'
+        "
+        [disabled]="!scroller.room().canScrollTowardStart"
+        (click)="scroller.scrollTowardStart()"
+      >
+        <span appMaskIcon="/icons/chevron-right.svg" [iconSize]="18"></span>
+      </button>
+      <button
+        type="button"
+        aria-label="الفئات التالية"
+        class="grid size-10 place-items-center rounded-full transition-colors"
+        [class]="
+          scroller.room().canScrollTowardEnd
+            ? 'bg-accent text-white hover:bg-accent-hover'
+            : 'bg-chip text-black'
+        "
+        [disabled]="!scroller.room().canScrollTowardEnd"
+        (click)="scroller.scrollTowardEnd()"
+      >
+        <span appMaskIcon="/icons/chevron-left.svg" [iconSize]="18"></span>
+      </button>
+    </div>
+  </div>
+
+  <ul
+    appHorizontalScroller
+    #scroller="horizontalScroller"
+    class="bleed-scroller scrollbar-hidden mt-8 flex snap-x snap-mandatory gap-6 overflow-x-auto py-2 sm:gap-10"
+  >
+    @for (category of categories(); track category.id) {
+      <li class="w-[130px] shrink-0 snap-start sm:w-40">
+        <button
+          type="button"
+          class="group flex w-full flex-col items-center gap-4 rounded-[120px] text-center"
+          [attr.aria-label]="'تصفح ' + category.name + '، ' + category.placeCountLabel"
+          (click)="categorySelected.emit(category.id)"
+        >
+          <span class="relative block aspect-[2/3] w-full overflow-hidden rounded-[120px]">
+            <img
+              [ngSrc]="category.imageUrl"
+              alt=""
+              width="320"
+              height="480"
+              class="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <span
+              class="absolute inset-0 flex translate-y-full flex-col items-center justify-center rounded-[120px] bg-black/60 ps-[26px] pe-6 text-white transition-transform duration-300 group-hover:translate-y-0 group-focus-visible:translate-y-0"
+            >
+              <span class="flex items-center gap-2">
+                <img src="/icons/arrow-browse.svg" alt="" width="24" height="24" class="size-6" />
+                <span class="font-cairo text-xl font-semibold">تصفح</span>
+              </span>
+              <span class="font-cairo text-sm">{{ category.placeCountLabel }}</span>
+            </span>
+          </span>
+          <span class="text-lg leading-6 font-medium text-black sm:text-xl">{{
+            category.name
+          }}</span>
+        </button>
+      </li>
+    }
+  </ul>
+</section>

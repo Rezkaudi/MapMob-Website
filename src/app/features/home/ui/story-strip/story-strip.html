@@ -1,0 +1,35 @@
+<section aria-labelledby="stories-heading">
+  <h2 id="stories-heading" class="sr-only">قصص المتاجر</h2>
+  <ul
+    class="bleed-scroller scrollbar-hidden -my-4 flex snap-x snap-mandatory items-center gap-5 overflow-x-auto py-4 sm:gap-10"
+  >
+    @for (story of stories(); track story.id) {
+      <li class="flex w-[88px] shrink-0 snap-start flex-col items-center gap-2.5 sm:w-[120px]">
+        <span
+          class="relative grid aspect-square w-full place-items-center rounded-full p-[3px] shadow-[0_10px_15px_-3px_rgba(0,0,0,0.10),0_4px_6px_-4px_rgba(0,0,0,0.10)]"
+          [class]="
+            story.hasNewStory
+              ? 'bg-[linear-gradient(45deg,#0583EC_0%,#8B5CF6_50%,#EC4899_100%)]'
+              : 'bg-story-ring'
+          "
+        >
+          <span class="grid size-full place-items-center rounded-full bg-white p-[2px]">
+            <img
+              [ngSrc]="story.imageUrl"
+              alt=""
+              width="220"
+              height="220"
+              class="size-full rounded-full object-cover"
+            />
+          </span>
+        </span>
+        <span class="pt-1 text-center text-sm leading-[18px] font-medium text-ink-soft">
+          {{ story.storeName }}
+          @if (story.hasNewStory) {
+            <span class="sr-only">قصة جديدة</span>
+          }
+        </span>
+      </li>
+    }
+  </ul>
+</section>

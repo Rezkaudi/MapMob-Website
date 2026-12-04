@@ -1,0 +1,94 @@
+<section aria-labelledby="places-heading" class="site-container flex flex-col items-center gap-8">
+  <div class="flex w-full items-start justify-between gap-4 lg:h-[71.63px]">
+    <h2
+      id="places-heading"
+      class="relative text-2xl leading-[44px] font-medium text-black sm:text-[32px]"
+    >
+      أماكن مميزة على MapMob
+      <img
+        src="/images/home/underline-featured-places.webp"
+        alt=""
+        width="123"
+        height="19"
+        class="pointer-events-none absolute start-[237.5px] top-[33.5px] hidden w-[123px] sm:block"
+      />
+    </h2>
+    <button
+      type="button"
+      class="mt-[3px] shrink-0 rounded font-cairo text-base leading-none font-bold text-accent hover:text-accent-hover"
+      (click)="categorySelected.emit(null)"
+    >
+      رؤية الكل
+    </button>
+  </div>
+
+  <ul
+    class="scrollbar-hidden -mx-5 flex max-w-[calc(100%+2.5rem)] gap-4 overflow-x-auto px-5 sm:mx-0 sm:max-w-full sm:flex-wrap sm:justify-center sm:px-0"
+  >
+    @for (filter of filters(); track filter.label) {
+      <li class="shrink-0">
+        <button
+          type="button"
+          class="flex h-11 items-center rounded-[20px] px-4 py-3.5 text-base leading-none transition-colors"
+          [class]="
+            filter.categoryId === selectedCategoryId()
+              ? 'bg-primary text-white'
+              : 'bg-chip text-black hover:bg-chip-hover'
+          "
+          [attr.aria-pressed]="filter.categoryId === selectedCategoryId()"
+          (click)="categorySelected.emit(filter.categoryId)"
+        >
+          {{ filter.label }}
+        </button>
+      </li>
+    }
+  </ul>
+
+  <div class="flex w-full flex-col items-center gap-6">
+    @if (places().length) {
+      <ul class="grid w-full grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
+        @for (place of places(); track place.id) {
+          <li>
+            <app-place-card
+              [place]="place"
+              [isFavorite]="favoritePlaceIds().includes(place.id)"
+              (favoriteToggled)="favoriteToggled.emit($event)"
+            />
+          </li>
+        }
+      </ul>
+    } @else {
+      <p
+        class="grid h-[360px] w-full place-items-center rounded-[32px] bg-white text-center text-base text-muted"
+      >
+        لا توجد أماكن تطابق اختيارك حالياً.
+      </p>
+    }
+
+    <div class="flex h-[58px] items-center gap-6">
+      <button
+        type="button"
+        aria-label="المزيد من الأماكن"
+        class="grid size-10 place-items-center rounded-full transition-colors"
+        [class]="hasNextPage() ? 'text-accent hover:text-accent-hover' : 'text-pager-idle'"
+        [disabled]="!hasNextPage()"
+        (click)="nextPageRequested.emit()"
+      >
+        <span appMaskIcon="/icons/pager-arrow-forward.svg" [iconSize]="57"></span>
+      </button>
+      <span class="text-base leading-none font-medium text-black" aria-hidden="true"
+        >رؤية المزيد</span
+      >
+      <button
+        type="button"
+        aria-label="الأماكن السابقة"
+        class="grid size-10 place-items-center rounded-full transition-colors"
+        [class]="hasPreviousPage() ? 'text-accent hover:text-accent-hover' : 'text-pager-idle'"
+        [disabled]="!hasPreviousPage()"
+        (click)="previousPageRequested.emit()"
+      >
+        <span appMaskIcon="/icons/pager-arrow-back.svg" [iconSize]="57"></span>
+      </button>
+    </div>
+  </div>
+</section>

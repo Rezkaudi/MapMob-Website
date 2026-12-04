@@ -1,0 +1,71 @@
+<section
+  aria-labelledby="offers-heading"
+  aria-roledescription="عرض متتابع"
+  class="relative flex flex-col items-center overflow-hidden pt-16 pb-20 lg:h-[752px] lg:pt-[117px] lg:pb-0"
+>
+  <h2
+    id="offers-heading"
+    class="relative text-2xl leading-none font-medium text-black sm:text-[32px]"
+  >
+    عروض مميزة
+    <img
+      src="/images/home/underline-featured-offers.webp"
+      alt=""
+      width="171"
+      height="21"
+      class="pointer-events-none absolute top-[34px] left-[-6.8px] w-[150px] sm:top-[42.5px] sm:w-[170.5px]"
+    />
+  </h2>
+
+  @if (activeOffer(); as offer) {
+    <div class="relative mt-20 lg:mt-[88px]">
+      <img
+        [ngSrc]="offer.imageUrl"
+        alt=""
+        width="640"
+        height="800"
+        class="pointer-events-none absolute top-1/2 left-1/2 -z-10 size-[min(500px,120vw)] -translate-x-1/2 -translate-y-1/2 rounded-[32px] object-cover blur-[100px] select-none"
+      />
+
+      <div class="relative flex items-center">
+        <button
+          type="button"
+          aria-label="العرض السابق"
+          class="absolute -start-9 z-10 grid size-[68px] place-items-center rounded-[50px] border border-white/20 bg-white/10 p-3.5 backdrop-blur-[8px] transition-colors hover:bg-white/25"
+          (click)="previousOfferRequested.emit()"
+        >
+          <img src="/icons/chevron-down-large.svg" alt="" width="40" height="40" class="size-10" />
+        </button>
+
+        @for (current of [offer]; track current.id) {
+          <article
+            animate.enter="offer-enter"
+            class="relative isolate flex h-[min(400px,calc((100vw-5rem)*1.25))] w-[min(320px,calc(100vw-5rem))] flex-col items-center justify-between overflow-hidden rounded-[32px] border-2 border-white/80 px-[15px] py-4 shadow-[4px_4px_20px_0_rgba(0,0,0,0.06)]"
+          >
+            <img [ngSrc]="current.imageUrl" alt="" fill class="-z-10 object-cover" />
+            <div
+              class="flex flex-col items-center gap-2.5 rounded-3xl border border-white/10 bg-white/10 px-6 py-3 text-center font-cairo backdrop-blur-[12px]"
+              aria-live="polite"
+            >
+              <h3 class="text-[22px] leading-none font-semibold text-white">{{ current.title }}</h3>
+              <p class="text-sm leading-none font-bold text-black">{{ current.storeName }}</p>
+            </div>
+            <app-discover-link class="w-full max-w-[290px]" [subject]="current.title" />
+          </article>
+        }
+
+        <button
+          type="button"
+          aria-label="العرض التالي"
+          class="absolute -end-9 z-10 grid size-[68px] place-items-center rounded-[50px] border border-white/20 bg-white/10 p-3.5 backdrop-blur-[8px] transition-colors hover:bg-white/25"
+          (click)="nextOfferRequested.emit()"
+        >
+          <img src="/icons/chevron-up-large.svg" alt="" width="40" height="40" class="size-10" />
+        </button>
+      </div>
+      <p class="sr-only" aria-live="polite">
+        العرض {{ activeIndex() + 1 }} من {{ offers().length }}
+      </p>
+    </div>
+  }
+</section>

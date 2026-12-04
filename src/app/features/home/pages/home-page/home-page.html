@@ -1,0 +1,46 @@
+<app-hero-section
+  [categories]="store.categories()"
+  [governorates]="store.governorates()"
+  (searched)="searchPlaces($event)"
+/>
+
+<app-story-strip class="mt-6" [stories]="store.stories()" />
+
+<app-category-carousel
+  class="mt-16 lg:mt-20"
+  [categories]="store.categories()"
+  (categorySelected)="browseCategory($event)"
+/>
+
+<app-featured-places-section
+  id="places"
+  class="mt-20 scroll-mt-6 lg:mt-[120px]"
+  [filters]="store.placeFilters()"
+  [selectedCategoryId]="store.selectedCategoryId()"
+  [places]="store.visiblePlaces()"
+  [favoritePlaceIds]="store.favoritePlaceIds()"
+  [hasPreviousPage]="store.hasPreviousPlacesPage()"
+  [hasNextPage]="store.hasNextPlacesPage()"
+  (categorySelected)="store.selectCategory($event)"
+  (previousPageRequested)="store.showPreviousPlacesPage()"
+  (nextPageRequested)="store.showNextPlacesPage()"
+  (favoriteToggled)="store.toggleFavorite($event)"
+/>
+
+<app-featured-offers-section
+  id="offers"
+  class="lg:mt-[41.37px]"
+  [offers]="store.offers()"
+  [activeOffer]="store.activeOffer()"
+  [activeIndex]="store.activeOfferIndex()"
+  (previousOfferRequested)="store.showPreviousOffer()"
+  (nextOfferRequested)="store.showNextOffer()"
+/>
+
+<app-app-download-section id="download" />
+
+<app-why-us-section id="why-us" class="mt-16 scroll-mt-6 lg:mt-[120px]" />
+
+<app-stats-band class="mt-16 lg:mt-20" [stats]="store.stats()" />
+
+<app-provider-cta-banner class="mt-16 mb-16 lg:mt-20 lg:mb-[99px]" />

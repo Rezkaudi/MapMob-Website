@@ -11,22 +11,22 @@ to solve something, look at how the Dashboard does it first.
 
 ## Commands
 
-| Command | What it does |
-|---|---|
-| `npm start` | Dev server on http://localhost:4200 |
-| `npm test` | Run tests once (Vitest) |
-| `npm run test:watch` | Run tests on every save |
-| `npm run build` | Production build (prerendered) into `dist/mapmob-website/browser` |
-| `npm run format` | Format all files with Prettier |
-| `ng generate component <path>` | Make a new component |
+| Command                        | What it does                                                      |
+| ------------------------------ | ----------------------------------------------------------------- |
+| `npm start`                    | Dev server on http://localhost:4200                               |
+| `npm test`                     | Run tests once (Vitest)                                           |
+| `npm run test:watch`           | Run tests on every save                                           |
+| `npm run build`                | Production build (prerendered) into `dist/mapmob-website/browser` |
+| `npm run format`               | Format all files with Prettier                                    |
+| `ng generate component <path>` | Make a new component                                              |
 
 ## Design handoff (Figma)
 
 The designs live in `figma-design/`, one folder per page:
 
-| Folder | Page | Route |
-|---|---|---|
-| `home-page/` | Home | `/` |
+| Folder            | Page           | Route             |
+| ----------------- | -------------- | ----------------- |
+| `home-page/`      | Home           | `/`               |
 | `privacy-policy/` | Privacy policy | `/privacy-policy` |
 | `delete-account/` | Delete account | `/delete-account` |
 
@@ -36,8 +36,10 @@ code is wrong. Read `coverage.json` for values you must not trust blindly.
 
 - Wire design tokens into `src/styles.css` under `@theme` **before** building
   components. Never hard-code a color, font, or spacing value a token covers.
-- Copy icons and images from the page's `assets/` into `public/` and keep the
-  file names.
+- Copy icons and images from the page's `assets/` into `public/icons/` and
+  `public/images/<page>/`. Rename them to say what they show
+  (`place-royal-inn-hotel.webp`, not `place-card-3.jpg`). Photos go in as WebP at
+  2x their display size.
 - Do not invent text, colors, or sections that are not in the design.
 
 ## Backend API settings
@@ -159,6 +161,7 @@ Good: `selectedGovernorate`, `loadNearbyPlaces`, `DeleteAccountStore`
 Bad: `data`, `tmp`, `handleIt`, `mgr`, `x`
 
 Rules:
+
 - Variables and properties: nouns.
 - Functions and methods: verb first (`getPlaces`, `submitRequest`, `isVisible`).
 - Booleans start with `is`, `has`, `can`, or `should`.
@@ -173,7 +176,7 @@ Write code that explains itself. Do not write big comment blocks.
 - No comment that repeats the code.
 - No header banners, no file-description blocks, no `@author` tags.
 - No commented-out code. Delete it.
-- Write a short comment only when the *why* is not obvious. One line.
+- Write a short comment only when the _why_ is not obvious. One line.
 - A one-line `/** ... */` on an exported constant or public store method is fine
   when the name alone does not say why it exists.
 
