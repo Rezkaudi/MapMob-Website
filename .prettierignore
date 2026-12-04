@@ -1,0 +1,5 @@
+figma-design/
+dist/
+.angular/
+node_modules/
+package-lock.json

@@ -22,7 +22,7 @@ to solve something, look at how the Dashboard does it first.
 
 ## Design handoff (Figma)
 
-The designs live in `Figma Design/`, one folder per page:
+The designs live in `figma-design/`, one folder per page:
 
 | Folder | Page | Route |
 |---|---|---|
