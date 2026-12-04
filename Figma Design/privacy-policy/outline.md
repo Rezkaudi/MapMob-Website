@@ -1,0 +1,323 @@
+- screen · "Privacy Policy" · 1280×4865 · column  #126:13059
+  - section · "Container" · 1280×4865 · column  #126:13060
+    - nav · "Header - Top Site Navigation" · 1280×69 · column  #126:13061
+      - section · "Container" · 1152×68 · row/553.46  #126:13062
+        - nav · "Nav - التنقل الرئيسي" · 441×28 · row/24  #126:13063
+          - container · "Link" · 70×20 · column  #126:13064
+            - text · "Text" · 70×20 · “تواصل معنا”  #126:13065
+          - container · "Link" · 99×20 · column  #126:13066
+            - text · "Text" · 99×20 · “الشروط والأحكام”  #126:13067
+          - container · "Link" · 126×28 · column  #126:13068
+            - text · "Text" · 126×22 · “سياسة الخصوصية”  #126:13069
+          - container · "Link" · 73×20 · column  #126:13070
+            - text · "Text" · 73×20 · “عن MapMob”  #126:13071
+        - container · "Link - MapMob Brand Logo" · 110×36 · row/8  #126:13072
+          - section · "Container" · 66×28 · column  #126:13073
+            - text · "Text" · 66×28 · “MapMob”  #126:13074
+          - icon · "SVG" · 36×36 · assets/icons/svg.svg  #126:13075
+    - section · "Main Content" · 1280×4634 · column/48  #126:13079
+      - header · "Section - 1. Page Header" · 1280×307 · column  #126:13080
+        - section · "Container" · 768×210 · column/16  #126:13081
+          - container · "Background:align-flex-start" · 768×26 · column  #126:13082
+            - container · "Background" · 116×26 · row/8  #126:13083
+              - section · "Container" · 69×18 · column  #126:13084
+                - text · "Text" · 69×18 · “Privacy Policy”  #126:13085
+              - icon · "Container" · 15×15 · assets/icons/container.svg  #126:13086
+          - heading · "Heading 1" · 768×52 · column  #126:13088
+            - text · "Text" · 345×52 · “سياسة الخصوصية”  #126:13089
+          - section · "Container" · 768×60 · column  #126:13090
+            - text · "Text" · 712×60 · “نحن في MapMob نحرص على حماية خصوصيتك وبي…”  #126:13091
+          - section · "Container" · 768×24 · row/8  #126:13092
+            - section · "Container" · 171×20 · column  #126:13093
+              - text · "Text" · 171×20 · “آخر تحديث: [يوم / شهر / سنة]”  #126:13094
+            - icon · "Container" · 16×16 · assets/icons/container-2.svg  #126:13095
+      - section · "2. Table of Contents + 3. Privacy Policy Content" · 976×3966 · grid/32  #126:13097
+        - section · "3. Privacy Policy Content Cards" · 640×3966 · column/24  #126:13098
+          - section · "Article - Section 1" · 640×298 · column/16  #126:13099
+            - header · "Header" · 574×40 · row/16  #126:13100
+              - heading · "Heading 2" · 57×30 · column  #126:13101
+                - text · "Text" · 57×30 · “مقدمة”  #126:13102
+              - icon · "Background" · 40×40 · assets/icons/background.svg  #126:13103
+            - section · "Container" · 574×176 · column/8  #126:13106
+              - section · "Container" · 574×112 · column  #126:13107
+                - text · "Text" · 555×112 · “تهدف سياسة الخصوصية هذه إلى توضيح القواع…”  #126:13108
+              - section · "Container" · 574×56 · column  #126:13109
+                - text · "Text" · 570×56 · “تنطبق هذه السياسة على جميع زوار ومستخدمي…”  #126:13110
+          - section · "Article - Section 2" · 640×430 · column/16  #126:13111
+            - header · "Header" · 574×40 · row/16  #126:13112
+              - heading · "Heading 2" · 208×30 · column  #126:13113
+                - text · "Text" · 208×30 · “المعلومات التي نجمعها”  #126:13114
+              - icon · "Background" · 40×40 · assets/icons/background-2.svg  #126:13115
+            - section · "Container" · 574×308 · column/8  #126:13118
+              - section · "Container" · 574×56 · column  #126:13119
+                - text · "Text" · 541×56 · “قد تجمع منصة MapMob المعلومات التي تقدمه…”  #126:13120
+              - list · "List" · 574×184 · column/4  #126:13121
+                - container · "Item" · 558×28 · row/113.11  #126:13122
+                  - text · "Text" · 5×28 · “ ”  #126:13123
+                  - text · "Text" · 440×28 · “معلومات الحساب: الاسم، اسم المستخدم، أو …”  #126:13124
+                - container · "Item" · 558×28 · row/92.33  #126:13125
+                  - text · "Text" · 5×28 · “ ”  #126:13126
+                  - text · "Text" · 461×28 · “بيانات التواصل: البريد الإلكتروني أو رقم…”  #126:13127
+                - container · "Item" · 558×28 · row/138.08  #126:13128
+                  - text · "Text" · 5×28 · “ ”  #126:13129
+                  - text · "Text" · 415×28 · “بيانات الموقع الجغرافي: الإحداثيات التقر…”  #126:13130
+                - container · "Item" · 558×28 · row/16.8  #126:13131
+                  - text · "Text" · 5×28 · “ ”  #126:13132
+                  - text · "Text" · 536×28 · “تفاعلات المستخدم: المراجعات، التقييمات، …”  #126:13133
+                - container · "Item" · 558×56 · row/33.88  #126:13134
+                  - text · "Text" · 5×28 · “ ”  #126:13135
+                  - text · "Text" · 519×56 · “معلومات الجهاز والاستخدام: نوع الجهاز، ن…”  #126:13136
+              - section · "Container" · 574×52 · column  #126:13137
+                - text · "Text" · 557×48 · “[ملاحظة مراجعة قانونية: تُحدَّث هذه القا…”  #126:13138
+          - section · "Article - Section 3" · 640×310 · column/16  #126:13139
+            - header · "Header" · 574×40 · row/16  #126:13140
+              - heading · "Heading 2" · 191×30 · column  #126:13141
+                - text · "Text" · 191×30 · “كيفية جمع المعلومات”  #126:13142
+              - icon · "Background" · 40×40 · assets/icons/background-3.svg  #126:13143
+            - section · "Container" · 574×188 · column/8  #126:13146
+              - section · "Container" · 574×28 · column  #126:13147
+                - text · "Text" · 516×28 · “تُجمع المعلومات من خلال مسارات واضحة ومب…”  #126:13148
+              - list · "List" · 574×152 · column/4  #126:13149
+                - container · "Item" · 558×28 · row/214.08  #126:13150
+                  - text · "Text" · 5×28 · “ ”  #126:13151
+                  - text · "Text" · 339×28 · “عند إنشاء حساب جديد أو تحديث بيانات ملفك…”  #126:13152
+                - container · "Item" · 558×28 · row/42.2  #126:13153
+                  - text · "Text" · 5×28 · “ ”  #126:13154
+                  - text · "Text" · 511×28 · “أثناء استخدامك للتطبيق، مثل البحث عن الأ…”  #126:13155
+                - container · "Item" · 558×56 · row/42.27  #126:13156
+                  - text · "Text" · 5×28 · “ ”  #126:13157
+                  - text · "Text" · 511×56 · “عبر الأذونات التي تمنحها من إعدادات جهاز…”  #126:13158
+                - container · "Item" · 558×28 · row/205.88  #126:13159
+                  - text · "Text" · 5×28 · “ ”  #126:13160
+                  - text · "Text" · 347×28 · “عند تواصلك مع فريق الدعم الفني أو إرسال …”  #126:13161
+          - section · "Article - Section 4" · 640×310 · column/16  #126:13162
+            - header · "Header" · 574×40 · row/16  #126:13163
+              - heading · "Heading 2" · 230×30 · column  #126:13164
+                - text · "Text" · 230×30 · “كيفية استخدام المعلومات”  #126:13165
+              - icon · "Background" · 40×40 · assets/icons/background-4.svg  #126:13166
+            - section · "Container" · 574×188 · column/8  #126:13169
+              - section · "Container" · 574×56 · column  #126:13170
+                - text · "Text" · 543×56 · “نستخدم المعلومات المجمّعة للأغراض التشغي…”  #126:13171
+              - list · "List" · 574×124 · column/4  #126:13172
+                - container · "Item" · 558×28 · row/39.55  #126:13173
+                  - text · "Text" · 5×28 · “ ”  #126:13174
+                  - text · "Text" · 513×28 · “تقديم خدمة اكتشاف الأماكن والأنشطة التجا…”  #126:13175
+                - container · "Item" · 558×28 · row/128.47  #126:13176
+                  - text · "Text" · 5×28 · “ ”  #126:13177
+                  - text · "Text" · 425×28 · “إدارة حسابك الشخصي وحفظ قوائمك المفضلة و…”  #126:13178
+                - container · "Item" · 558×28 · row/109.61  #126:13179
+                  - text · "Text" · 5×28 · “ ”  #126:13180
+                  - text · "Text" · 443×28 · “معالجة ونشر التقييمات والمراجعات والتفاع…”  #126:13181
+                - container · "Item" · 558×28 · row/153.95  #126:13182
+                  - text · "Text" · 5×28 · “ ”  #126:13183
+                  - text · "Text" · 399×28 · “تحسين جودة الخدمات واستقرار التطبيق ومعا…”  #126:13184
+          - section · "Article - Section 5" · 640×270 · column/16  #126:13185
+            - header · "Header" · 574×40 · row/15.99  #126:13186
+              - heading · "Heading 2" · 205×30 · column  #126:13187
+                - text · "Text" · 205×30 · “بيانات الموقع الجغرافي”  #126:13188
+              - icon · "Background" · 40×40 · assets/icons/background-5.svg  #126:13189
+            - section · "Container" · 574×148 · column/8  #126:13192
+              - section · "Container" · 574×84 · column  #126:13193
+                - text · "Text" · 555×84 · “تعتمد وظيفة MapMob الأساسية على مساعدتك …”  #126:13194
+              - section · "Container" · 574×56 · column  #126:13195
+                - text · "Text" · 570×56 · “يمكنك التحكم في إذن الموقع أو إيقافه في …”  #126:13196
+          - section · "Article - Section 6" · 640×362 · column/16  #126:13197
+            - header · "Header" · 574×40 · row/15.99  #126:13198
+              - heading · "Heading 2" · 168×30 · column  #126:13199
+                - text · "Text" · 168×30 · “مشاركة المعلومات”  #126:13200
+              - icon · "Background" · 40×40 · assets/icons/background-6.svg  #126:13201
+            - section · "Container" · 574×240 · column/8  #126:13204
+              - section · "Container" · 574×56 · column  #126:13205
+                - text · "Text" · 569×56 · “لا تبيع منصة MapMob بياناتك الشخصية لأي …”  #126:13206
+              - list · "List" · 574×176 · column/4  #126:13207
+                - container · "Item" · 558×56 · row/20.84  #126:13208
+                  - text · "Text" · 5×28 · “ ”  #126:13209
+                  - text · "Text" · 532×56 · “مزودو الخدمات التقنية: [أدخل فئات مزودي …”  #126:13210
+                - container · "Item" · 558×56 · row/17  #126:13211
+                  - text · "Text" · 5×28 · “ ”  #126:13212
+                  - text · "Text" · 536×56 · “المحتوى العام: التقييمات والمراجعات التي…”  #126:13213
+                - container · "Item" · 558×56 · row/32.92  #126:13214
+                  - text · "Text" · 5×28 · “ ”  #126:13215
+                  - text · "Text" · 520×56 · “الالتزامات النظامية: عند وجود طلب رسمي م…”  #126:13216
+          - section · "Article - Section 7" · 640×234 · column/16  #126:13217
+            - header · "Header" · 574×40 · row/16  #126:13218
+              - heading · "Heading 2" · 121×30 · column  #126:13219
+                - text · "Text" · 121×30 · “حماية البيانات”  #126:13220
+              - icon · "Background" · 40×40 · assets/icons/background-7.svg  #126:13221
+            - section · "Container" · 574×112 · column/8  #126:13224
+              - section · "Container" · 574×56 · column  #126:13225
+                - text · "Text" · 572×56 · “نلتزم بتطبيق تدابير تقنية وتنظيمية مناسب…”  #126:13226
+              - section · "Container" · 574×48 · column  #126:13227
+                - text · "Text" · 537×48 · “[أدخل وصفاً دقيقاً ومعتمداً للضوابط الأم…”  #126:13228
+          - section · "Article - Section 8" · 640×210 · column/16  #126:13229
+            - header · "Header" · 574×40 · row/16  #126:13230
+              - heading · "Heading 2" · 155×30 · column  #126:13231
+                - text · "Text" · 155×30 · “الاحتفاظ بالبيانات”  #126:13232
+              - icon · "Background" · 40×40 · assets/icons/background-8.svg  #126:13233
+            - section · "Container" · 574×88 · column/8  #126:13236
+              - section · "Container" · 574×56 · column  #126:13237
+                - text · "Text" · 560×56 · “تحتفظ MapMob ببياناتك الشخصية فقط للمدة …”  #126:13238
+              - section · "Container" · 574×24 · column  #126:13239
+                - text · "Text" · 554×24 · “[أدخل مدد الاحتفاظ المعتمدة وإجراءات الح…”  #126:13240
+          - section · "Article - Section 9" · 640×278 · column/16  #126:13241
+            - header · "Header" · 574×40 · row/16  #126:13242
+              - heading · "Heading 2" · 147×30 · column  #126:13243
+                - text · "Text" · 147×30 · “حقوق المستخدم”  #126:13244
+              - icon · "Background" · 40×40 · assets/icons/background-9.svg  #126:13245
+            - section · "Container" · 574×156 · column/8  #126:13248
+              - section · "Container" · 574×56 · column  #126:13249
+                - text · "Text" · 573×56 · “بصفتك مستخدماً لمنصة MapMob، يحق لك ممار…”  #126:13250
+              - list · "List" · 574×92 · column/4  #126:13251
+                - container · "Item" · 558×28 · row/256.45  #126:13252
+                  - text · "Text" · 5×28 · “ ”  #126:13253
+                  - text · "Text" · 297×28 · “حق الوصول إلى بياناتك الشخصية والاطلاع ع…”  #126:13254
+                - container · "Item" · 558×28 · row/273.33  #126:13255
+                  - text · "Text" · 5×28 · “ ”  #126:13256
+                  - text · "Text" · 280×28 · “حق طلب تصحيح أو تحديث بياناتك غير الدقيق…”  #126:13257
+                - container · "Item" · 558×28 · row/131.84  #126:13258
+                  - text · "Text" · 5×28 · “ ”  #126:13259
+                  - text · "Text" · 421×28 · “حق طلب حذف بياناتك الشخصية أو سحب المواف…”  #126:13260
+          - section · "Article - Section 10" · 640×270 · column/16  #126:13261
+            - header · "Header" · 574×40 · row/16  #126:13262
+              - heading · "Heading 2" · 120×30 · column  #126:13263
+                - text · "Text" · 120×30 · “حذف الحساب”  #126:13264
+              - icon · "Background" · 40×40 · assets/icons/background-10.svg  #126:13265
+            - section · "Container" · 574×84 · column  #126:13268
+              - text · "Text" · 566×84 · “يمكنك طلب حذف حسابك في MapMob والبيانات …”  #126:13269
+            - footer · "Footer" · 574×48 · row  #126:13270
+              - container · "Link" · 199×44 · row/8  #126:13271
+                - section · "Container" · 125×22 · column  #126:13272
+                  - text · "Text" · 125×22 · “طلب حذف الحساب”  #126:13273
+                - icon · "Container" · 16×16 · assets/icons/container-3.svg  #126:13274
+          - section · "Article - Section 11" · 640×206 · column/16  #126:13276
+            - header · "Header" · 574×40 · row/16  #126:13277
+              - heading · "Heading 2" · 156×30 · column  #126:13278
+                - text · "Text" · 156×30 · “خصوصية الأطفال”  #126:13279
+              - icon · "Background" · 40×40 · assets/icons/background-11.svg  #126:13280
+            - section · "Container" · 574×84 · column  #126:13283
+              - text · "Text" · 554×84 · “خدمات MapMob غير موجّهة للأطفال دون سن […”  #126:13284
+          - section · "Article - Section 12" · 640×206 · column/16  #126:13285
+            - header · "Header" · 574×40 · row/16  #126:13286
+              - heading · "Heading 2" · 295×30 · column  #126:13287
+                - text · "Text" · 295×30 · “التعديلات على سياسة الخصوصية”  #126:13288
+              - icon · "Background" · 40×40 · assets/icons/background-12.svg  #126:13289
+            - section · "Container" · 574×84 · column  #126:13292
+              - text · "Text" · 573×84 · “قد نقوم بتحديث سياسة الخصوصية هذه من وقت…”  #126:13293
+          - section · "Article - Section 13" · 640×294 · column/16  #126:13294
+            - header · "Header" · 574×40 · row/16  #126:13295
+              - heading · "Heading 2" · 118×30 · column  #126:13296
+                - text · "Text" · 118×30 · “التواصل معنا”  #126:13297
+              - icon · "Background" · 40×40 · assets/icons/background-13.svg  #126:13298
+            - section · "Container" · 574×172 · column/8  #126:13301
+              - section · "Container" · 574×56 · column  #126:13302
+                - text · "Text" · 568×56 · “للاستفسارات أو الطلبات المتعلقة بالخصوصي…”  #126:13303
+              - section · "Container" · 574×108 · row/16  #126:13304
+                - container · "Background+Border" · 279×104 · column/4  #126:13305
+                  - section · "Container" · 245×18 · column  #126:13306
+                    - text · "Text" · 73×18 · “عنوان التواصل”  #126:13307
+                  - section · "Container" · 245×48 · column  #126:13308
+                    - text · "Text" · 236×48 · “[أدخل العنوان الرسمي في المملكة العربية …”  #126:13309
+                - container · "Background+Border" · 279×104 · column/4  #126:13310
+                  - section · "Container" · 245×18 · column  #126:13311
+                    - text · "Text" · 136×18 · “البريد الإلكتروني للخصوصية”  #126:13312
+                  - section · "Container" · 245×20 · column  #126:13313
+                    - text · "[privacy@mapmob.sa]" · 245×20 · “[privacy@mapmob.sa]”  #126:13314
+        - container · "Aside - فهرس المحتويات" · 304×615 · column  #126:13315
+          - nav · "Nav" · 304×615 · column/16  #126:13316
+            - header · "Header" · 254×33 · row/8  #126:13317
+              - heading · "Heading 2" · 129×24 · column  #126:13318
+                - text · "Text" · 129×24 · “محتويات السياسة”  #126:13319
+              - icon · "Container" · 18×18 · assets/icons/container-4.svg  #126:13320
+            - list · "List" · 254×516 · column/4  #126:13322
+              - container · "Item → Link" · 254×36 · row/8  #126:13323
+                - section · "Container" · 39×20 · column  #126:13324
+                  - text · "Text" · 39×20 · “مقدمة”  #126:13325
+                - container · "Background" · 6×6  #126:13326
+              - container · "Item → Link" · 254×36 · row/8  #126:13327
+                - section · "Container" · 138×20 · column  #126:13328
+                  - text · "Text" · 138×20 · “المعلومات التي نجمعها”  #126:13329
+                - container · "Background" · 6×6  #126:13330
+              - container · "Item → Link" · 254×36 · row/8  #126:13331
+                - section · "Container" · 128×20 · column  #126:13332
+                  - text · "Text" · 128×20 · “كيفية جمع المعلومات”  #126:13333
+                - container · "Background" · 6×6  #126:13334
+              - container · "Item → Link" · 254×36 · row/8  #126:13335
+                - section · "Container" · 153×20 · column  #126:13336
+                  - text · "Text" · 153×20 · “كيفية استخدام المعلومات”  #126:13337
+                - container · "Background" · 6×6  #126:13338
+              - container · "Item → Link" · 254×36 · row/8  #126:13339
+                - section · "Container" · 136×20 · column  #126:13340
+                  - text · "Text" · 136×20 · “بيانات الموقع الجغرافي”  #126:13341
+                - container · "Background" · 6×6  #126:13342
+              - container · "Item → Link" · 254×36 · row/8  #126:13343
+                - section · "Container" · 113×20 · column  #126:13344
+                  - text · "Text" · 113×20 · “مشاركة المعلومات”  #126:13345
+                - container · "Background" · 6×6  #126:13346
+              - container · "Item → Link" · 254×36 · row/8  #126:13347
+                - section · "Container" · 79×20 · column  #126:13348
+                  - text · "Text" · 79×20 · “حماية البيانات”  #126:13349
+                - container · "Background" · 6×6  #126:13350
+              - container · "Item → Link" · 254×36 · row/8  #126:13351
+                - section · "Container" · 101×20 · column  #126:13352
+                  - text · "Text" · 101×20 · “الاحتفاظ بالبيانات”  #126:13353
+                - container · "Background" · 6×6  #126:13354
+              - container · "Item → Link" · 254×36 · row/8  #126:13355
+                - section · "Container" · 98×20 · column  #126:13356
+                  - text · "Text" · 98×20 · “حقوق المستخدم”  #126:13357
+                - container · "Background" · 6×6  #126:13358
+              - container · "Item → Link" · 254×36 · row/8  #126:13359
+                - section · "Container" · 80×20 · column  #126:13360
+                  - text · "Text" · 80×20 · “حذف الحساب”  #126:13361
+                - container · "Background" · 6×6  #126:13362
+              - container · "Item → Link" · 254×36 · row/8  #126:13363
+                - section · "Container" · 105×20 · column  #126:13364
+                  - text · "Text" · 105×20 · “خصوصية الأطفال”  #126:13365
+                - container · "Background" · 6×6  #126:13366
+              - container · "Item → Link" · 254×36 · row/8  #126:13367
+                - section · "Container" · 197×20 · column  #126:13368
+                  - text · "Text" · 197×20 · “التعديلات على سياسة الخصوصية”  #126:13369
+                - container · "Background" · 6×6  #126:13370
+              - container · "Item → Link" · 254×36 · row/8  #126:13371
+                - section · "Container" · 78×20 · column  #126:13372
+                  - text · "Text" · 78×20 · “التواصل معنا”  #126:13373
+                - container · "Background" · 6×6  #126:13374
+      - section · "4. Distinct Contact Section" · 1280×265 · column  #126:13375
+        - container · "Background+Border+Shadow" · 976×168 · row/109.55  #126:13376
+          - section · "Container" · 152×46 · column  #126:13377
+            - button · "Link - COMPONENT: button-with-icon" · 152×46 · row/8  #126:13378
+              - text · "Text" · 78×22 · “تواصل معنا”  #126:13379
+              - icon · "Container" · 18×18 · assets/icons/container-5.svg  #126:13380
+          - section · "Container" · 648×102 · column/8  #126:13382
+            - section · "Container" · 648×34 · row/8  #126:13383
+              - heading · "Heading 2" · 380×34 · column  #126:13384
+                - text · "Text" · 380×34 · “هل لديك استفسار حول خصوصيتك؟”  #126:13385
+              - icon · "Container" · 20×20 · assets/icons/container-6.svg  #126:13386
+            - section · "Container" · 648×28 · column  #126:13388
+              - text · "Text" · 648×28 · “إذا كان لديك أي سؤال أو استفسار بخصوص سي…”  #126:13389
+            - section · "Container" · 648×24 · row/8  #126:13390
+              - section · "Container" · 148×20 · column  #126:13391
+                - text · "Text" · 148×20 · “[privacy@mapmob.sa]”  #126:13392
+              - section · "Container" · 93×20 · column  #126:13393
+                - text · "Text" · 93×20 · “البريد الإلكتروني:”  #126:13394
+    - footer · "5. Footer" · 1280×162 · column  #126:13395
+      - section · "Container" · 1152×161 · column/24  #126:13396
+        - section · "Container" · 1104×32 · row/568.51  #126:13397
+          - nav · "Nav - روابط التذييل" · 427×20 · row/24  #126:13398
+            - container · "Link" · 70×20 · column  #126:13399
+              - text · "Text" · 70×20 · “تواصل معنا”  #126:13400
+            - container · "Link" · 99×20 · column  #126:13401
+              - text · "Text" · 99×20 · “الشروط والأحكام”  #126:13402
+            - container · "Link" · 112×20 · column  #126:13403
+              - text · "Text" · 112×20 · “سياسة الخصوصية”  #126:13404
+            - container · "Link" · 73×20 · column  #126:13405
+              - text · "Text" · 73×20 · “عن MapMob”  #126:13406
+          - container · "Link - MapMob Logo:align-flex-start" · 109×32 · row  #126:13407
+            - container · "Link - MapMob Logo" · 109×32 · row/8  #126:13408
+              - section · "Container" · 69×28 · column  #126:13409
+                - text · "Text" · 69×28 · “MapMob”  #126:13410
+              - icon · "SVG" · 32×32 · assets/icons/svg-2.svg  #126:13411
+        - container · "HorizontalBorder" · 1104×41 · row/704.17  #126:13415
+          - section · "Container" · 148×24 · column  #126:13416
+            - text · "Text" · 148×24 · “المملكة العربية السعودية”  #126:13417
+          - section · "Container" · 252×24 · column  #126:13418
+            - text · "Text" · 252×24 · “© [السنة] MapMob. جميع الحقوق محفوظة.”  #126:13419

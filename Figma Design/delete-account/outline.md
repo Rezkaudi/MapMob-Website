@@ -1,0 +1,158 @@
+- screen · "Delete Account" · 1280×2042 · column  #126:13420
+  - section · "Container" · 1280×2042 · column  #126:13421
+    - nav · "Header - Top Site Navigation (consistent with MapMob website)" · 1280×69 · column  #126:13422
+      - section · "Container" · 1152×68 · row/567.22  #126:13423
+        - nav · "Nav - التنقل الرئيسي" · 427×20 · row/24  #126:13424
+          - container · "Link" · 70×20 · column  #126:13425
+            - text · "Text" · 70×20 · “تواصل معنا”  #126:13426
+          - container · "Link" · 99×20 · column  #126:13427
+            - text · "Text" · 99×20 · “الشروط والأحكام”  #126:13428
+          - container · "Link" · 112×20 · column  #126:13429
+            - text · "Text" · 112×20 · “سياسة الخصوصية”  #126:13430
+          - container · "Link" · 73×20 · column  #126:13431
+            - text · "Text" · 73×20 · “عن MapMob”  #126:13432
+        - container · "Link - MapMob Brand Logo" · 110×36 · row/8  #126:13433
+          - section · "Container" · 66×28 · column  #126:13434
+            - text · "Text" · 66×28 · “MapMob”  #126:13435
+          - icon · "SVG" · 36×36 · assets/icons/svg.svg  #126:13436
+    - section · "Main Content" · 1280×1811 · column  #126:13440
+      - header · "Section - 2. Page Header" · 1280×377 · column  #126:13441
+        - section · "Container" · 720×280 · column/16  #126:13442
+          - container · "Background:align-flex-start" · 720×26 · column  #126:13443
+            - container · "Background" · 125×26 · row/8  #126:13444
+              - section · "Container" · 78×18 · column  #126:13445
+                - text · "Text" · 78×18 · “Delete Account”  #126:13446
+              - icon · "Container" · 15×15 · assets/icons/container.svg  #126:13447
+          - heading · "Heading 1" · 720×52 · column  #126:13449
+            - text · "Text" · 245×52 · “حذف الحساب”  #126:13450
+          - section · "3. Introduction Section" · 720×60 · column  #126:13451
+            - text · "Text" · 719×60 · “نأسف لرغبتك في مغادرة MapMob. يمكنك من خ…”  #126:13452
+          - container · "Note - Warning Information Box:margin" · 720×94 · column  #126:13453
+            - container · "Note - Warning Information Box" · 720×90 · row/16  #126:13454
+              - section · "Container" · 650×56 · column  #126:13455
+                - text · "Text" · 599×56 · “يرجى الانتباه إلى أن حذف الحساب إجراء نه…”  #126:13456
+              - icon · "Margin" · 20×22 · assets/icons/margin.svg  #126:13457
+      - list · "4. Centered Account Deletion Form + 6. What Happens Next + 7. Privacy Link" · 768×1434 · column/32  #126:13460
+        - card · "Section - Form Card" · 720×725 · column/24  #126:13461
+          - header · "Header" · 654×71 · row/16  #126:13462
+            - section · "Container" · 308×54 · column  #126:13463
+              - heading · "Heading 2" · 308×30 · column  #126:13464
+                - text · "Text" · 225×30 · “بيانات طلب حذف الحساب”  #126:13465
+              - section · "Container" · 308×24 · column  #126:13466
+                - text · "Text" · 308×24 · “لا يتطلب تقديم هذا الطلب تسجيل الدخول إل…”  #126:13467
+            - icon · "Background" · 40×40 · assets/icons/background.svg  #126:13468
+          - list · "Form" · 654×564 · column/24  #126:13471
+            - container · "Full Name" · 654×80 · column/4  #126:13472
+              - container · "Label" · 654×22 · row/3.6  #126:13473
+                - text · "Text" · 5×22 · “*”  #126:13474
+                - text · "Text" · 88×22 · “الاسم الكامل”  #126:13475
+              - input · "Input" · 654×54 · column  #126:13476
+                - section · "Container" · 620×18 · column  #126:13477
+                  - text · "Text" · 118×15 · “أدخل اسمك الكامل”  #126:13478
+            - container · "Registered Email" · 654×80 · column/4  #126:13479
+              - container · "Label" · 654×22 · row/3.61  #126:13480
+                - text · "Text" · 5×22 · “*”  #126:13481
+                - text · "Text" · 165×22 · “البريد الإلكتروني المسجل”  #126:13482
+              - input · "Input" · 654×54 · column  #126:13483
+                - section · "Container" · 620×18 · column  #126:13484
+                  - text · "Text" · 232×15 · “أدخل البريد الإلكتروني المرتبط بحسابك”  #126:13485
+            - container · "Registered Phone Number with Country Code" · 654×80 · column/4  #126:13486
+              - container · "Label" · 654×22 · row/3.6  #126:13487
+                - text · "Text" · 5×22 · “*”  #126:13488
+                - text · "Text" · 135×22 · “رقم الهاتف المسجل”  #126:13489
+              - section · "Container" · 654×54 · grid/8  #126:13490
+                - section · "Container" · 213×54 · column  #126:13491
+                  - container · "Options" · 213×46 · row  #126:13492
+                    - icon · "image" · 20×20 · assets/icons/image.svg  #126:13493
+                    - section · "Container" · 187×20 · column  #126:13495
+                      - text · "+966 (SA)" · 187×20 · “+966 (SA)”  #126:13496
+                - input · "Input" · 433×54 · row  #126:13497
+                  - section · "Container" · 399×18 · column  #126:13498
+                    - text · "Text" · 206×15 · “أدخل رقم الهاتف المرتبط بحسابك”  #126:13499
+            - container · "Reason for Deletion (Optional)" · 654×80 · column/4  #126:13500
+              - container · "Label" · 654×22 · column  #126:13501
+                - text · "Text" · 190×22 · “سبب حذف الحساب (اختياري)”  #126:13502
+              - container · "Options" · 654×54 · column  #126:13503
+                - icon · "image" · 23×23 · assets/icons/image-2.svg  #126:13504
+                - section · "Container" · 620×28 · column  #126:13506
+                  - text · "Text" · 113×28 · “اختر سبباً (اختياري)”  #126:13507
+            - input · "Confirmation Checkbox" · 654×66 · column  #126:13508
+              - container · "Label" · 654×62 · row/8  #126:13509
+                - section · "Container" · 409×28 · column  #126:13510
+                  - text · "Text" · 409×28 · “أؤكد أنني صاحب الحساب وأرغب بحذف حسابي و…”  #126:13511
+                - input · "Input" · 16×16  #126:13512
+            - button · "5. Delete Account Button" · 654×58 · column  #126:13513
+              - button · "Button - COMPONENT: button-destructive" · 654×50 · row/8  #126:13514
+                - text · "Text" · 166×22 · “تقديم طلب حذف الحساب”  #126:13515
+                - icon · "Container" · 18×18 · assets/icons/container-2.svg  #126:13516
+        - section · "6. Important Information Section: What happens after submission" · 720×443 · column/24  #126:13518
+          - header · "Header" · 654×40 · row/16  #126:13519
+            - heading · "Heading 2" · 297×30 · column  #126:13520
+              - text · "Text" · 297×30 · “ماذا يحدث بعد تقديم طلب الحذف؟”  #126:13521
+            - icon · "Background" · 40×40 · assets/icons/background-2.svg  #126:13522
+          - section · "Container" · 654×236 · grid/16  #126:13525
+            - container · "Step 1" · 319×110 · column/4  #126:13526
+              - section · "Container" · 285×24 · row/8  #126:13527
+                - heading · "Heading 3" · 98×24 · column  #126:13528
+                  - text · "Text" · 98×24 · “استلام الطلب”  #126:13529
+                - icon · "Container" · 18×18 · assets/icons/container-3.svg  #126:13530
+              - section · "Container" · 285×48 · column  #126:13532
+                - text · "Text" · 260×48 · “سيتم استلام طلب حذف الحساب والتحقق من مل…”  #126:13533
+            - container · "Step 2" · 319×110 · column/4  #126:13534
+              - section · "Container" · 285×24 · row/8  #126:13535
+                - heading · "Heading 3" · 100×24 · column  #126:13536
+                  - text · "Text" · 100×24 · “معالجة الطلب”  #126:13537
+                - icon · "Container" · 18×18 · assets/icons/container-4.svg  #126:13538
+              - section · "Container" · 285×24 · column  #126:13540
+                - text · "Text" · 237×24 · “ستتم مراجعة الطلب وبدء إجراءات الحذف.”  #126:13541
+            - container · "Step 3" · 319×110 · column/4  #126:13542
+              - section · "Container" · 285×24 · row/8  #126:13543
+                - heading · "Heading 3" · 91×24 · column  #126:13544
+                  - text · "Text" · 91×24 · “حذف البيانات”  #126:13545
+                - icon · "Container" · 18×18 · assets/icons/container-5.svg  #126:13546
+              - section · "Container" · 285×48 · column  #126:13548
+                - text · "Text" · 280×48 · “سيتم حذف الحساب والبيانات الشخصية المرتب…”  #126:13549
+            - container · "Step 4" · 319×110 · column/4  #126:13550
+              - section · "Container" · 285×24 · row/8  #126:13551
+                - heading · "Heading 3" · 83×24 · column  #126:13552
+                  - text · "Text" · 83×24 · “تأكيد الحذف”  #126:13553
+                - icon · "Container" · 18×18 · assets/icons/container-6.svg  #126:13554
+              - section · "Container" · 285×24 · column  #126:13556
+                - text · "Text" · 271×24 · “سيتم إعلام المستخدم عند اكتمال عملية الح…”  #126:13557
+          - card · "Paragraph+HorizontalBorder" · 654×53  #126:13558
+            - text · "Text" · 637×48 · “ملاحظة: قد يتم الاحتفاظ ببعض المعلومات ا…”  #126:13559
+            - text · "Link → سياسة الخصوصية" · 110×24 · “سياسة الخصوصية”  #126:13560
+            - text · "Text" · 4×24 · “.”  #126:13561
+        - section · "7. Privacy Policy Link Section" · 720×106 · row/16  #126:13562
+          - container · "Link" · 166×38 · row/4  #126:13563
+            - icon · "Container" · 16×16 · assets/icons/container-7.svg  #126:13564
+            - section · "Container" · 112×20 · column  #126:13566
+              - text · "Text" · 112×20 · “سياسة الخصوصية”  #126:13567
+          - container · "Paragraph" · 488×56  #126:13568
+            - text · "Text" · 437×28 · “لمعرفة المزيد حول كيفية تعاملنا مع بيانا…”  #126:13569
+            - text · "Link → سياسة الخصوصية" · 126×22 · “سياسة الخصوصية”  #126:13570
+            - text · "Text" · 4×28 · “.”  #126:13571
+    - footer · "8. Footer (consistent with MapMob website)" · 1280×162 · column  #126:13572
+      - section · "Container" · 1152×161 · column/24  #126:13573
+        - section · "Container" · 1104×32 · row/464.15  #126:13574
+          - nav · "Nav - روابط التذييل" · 531×20 · row/24  #126:13575
+            - container · "Link" · 70×20 · column  #126:13576
+              - text · "Text" · 70×20 · “تواصل معنا”  #126:13577
+            - container · "Link" · 80×20 · column  #126:13578
+              - text · "Text" · 80×20 · “حذف الحساب”  #126:13579
+            - container · "Link" · 99×20 · column  #126:13580
+              - text · "Text" · 99×20 · “الشروط والأحكام”  #126:13581
+            - container · "Link" · 112×20 · column  #126:13582
+              - text · "Text" · 112×20 · “سياسة الخصوصية”  #126:13583
+            - container · "Link" · 73×20 · column  #126:13584
+              - text · "Text" · 73×20 · “عن MapMob”  #126:13585
+          - container · "Link - MapMob Logo:align-flex-start" · 109×32 · row  #126:13586
+            - container · "Link - MapMob Logo" · 109×32 · row/8  #126:13587
+              - section · "Container" · 69×28 · column  #126:13588
+                - text · "Text" · 69×28 · “MapMob”  #126:13589
+              - icon · "SVG" · 32×32 · assets/icons/svg-2.svg  #126:13590
+        - container · "HorizontalBorder" · 1104×41 · row/704.17  #126:13594
+          - section · "Container" · 148×24 · column  #126:13595
+            - text · "Text" · 148×24 · “المملكة العربية السعودية”  #126:13596
+          - section · "Container" · 252×24 · column  #126:13597
+            - text · "Text" · 252×24 · “© [السنة] MapMob. جميع الحقوق محفوظة.”  #126:13598

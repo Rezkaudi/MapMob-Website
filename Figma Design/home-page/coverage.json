@@ -1,0 +1,148 @@
+{
+  "exact": false,
+  "summary": "8 kind(s) of detail could not be represented exactly. Read each entry before assuming structure.json is complete; design/raw-figma.json holds the unmodified values.",
+  "byKind": [
+    {
+      "kind": "text-segments-failed",
+      "count": 50,
+      "detail": "Per-run text styles could not be read. Use the node's single style and check preview.png for mixed formatting.",
+      "nodeIds": [
+        "126:11914",
+        "126:11915",
+        "126:11916",
+        "126:11921",
+        "126:11929",
+        "126:11934",
+        "126:11939",
+        "126:11945",
+        "126:11946",
+        "126:11953",
+        "126:11959",
+        "I126:11961;333:1829",
+        "I126:11962;333:1829",
+        "I126:11963;333:1829",
+        "I126:11964;333:1829",
+        "126:11974",
+        "I126:11977;365:1877",
+        "I126:11977;365:1878",
+        "126:11978",
+        "I126:11980;365:1877",
+        "I126:11980;365:1878",
+        "126:11981",
+        "I126:11983;365:1877",
+        "I126:11983;365:1878",
+        "126:11984",
+        "I126:11986;365:1877",
+        "I126:11986;365:1878",
+        "126:11987",
+        "I126:11989;365:1877",
+        "I126:11989;365:1878",
+        "126:11990",
+        "I126:11992;365:1877",
+        "I126:11992;365:1878",
+        "126:11993",
+        "I126:11995;365:1877",
+        "I126:11995;365:1878",
+        "126:11996",
+        "I126:11998;365:1877",
+        "I126:11998;365:1878",
+        "126:11999",
+        "126:12003",
+        "126:12004",
+        "126:12007",
+        "126:12009",
+        "126:12011",
+        "126:12013",
+        "126:12015",
+        "126:12017",
+        "126:12024",
+        "126:12028"
+      ]
+    },
+    {
+      "kind": "icon-export-failed",
+      "count": 19,
+      "detail": "This vector could not be exported as SVG. Recreate it from preview.png or ask the designer for an export.",
+      "nodeIds": [
+        "I126:11962;333:1833",
+        "I126:11963;333:1833",
+        "I126:11964;333:1833",
+        "I126:11977;365:1880",
+        "I126:11977;365:1881",
+        "I126:11980;365:1880",
+        "I126:11980;365:1881",
+        "I126:11983;365:1880",
+        "I126:11983;365:1881",
+        "I126:11986;365:1880",
+        "I126:11986;365:1881",
+        "I126:11989;365:1880",
+        "I126:11989;365:1881",
+        "I126:11992;365:1880",
+        "I126:11992;365:1881",
+        "I126:11995;365:1880",
+        "I126:11995;365:1881",
+        "I126:11998;365:1880",
+        "I126:11998;365:1881"
+      ]
+    },
+    {
+      "kind": "variant-properties",
+      "count": 4,
+      "detail": "Figma refused to report this instance's variant values because its component set has errors (duplicate or conflicting variants). Open the component set in Figma and resolve the conflict, or read the variant names off the layer name.",
+      "nodeIds": [
+        "126:11961",
+        "126:11962",
+        "126:11963",
+        "126:11964"
+      ]
+    },
+    {
+      "kind": "component-properties",
+      "count": 4,
+      "detail": "This instance's component properties could not be read. Treat its visible content as the values and derive the prop names from the main component.",
+      "nodeIds": [
+        "126:11961",
+        "126:11962",
+        "126:11963",
+        "126:11964"
+      ]
+    },
+    {
+      "kind": "variant-options",
+      "count": 4,
+      "detail": "The component set has existing errors in Figma, so the full list of variant options is unavailable. Build the variant API from the variants you can see, and expect it to be incomplete.",
+      "nodeIds": [
+        "126:11961",
+        "126:11962",
+        "126:11963",
+        "126:11964"
+      ]
+    },
+    {
+      "kind": "unsupported-effect",
+      "count": 3,
+      "detail": "Effect \"TEXTURE\" has no CSS equivalent. Match it visually against preview.png or export the layer as an image.",
+      "nodeIds": [
+        "126:12147",
+        "126:12205",
+        "126:12238"
+      ]
+    },
+    {
+      "kind": "corner-smoothing",
+      "count": 1,
+      "detail": "Figma squircle corners have no CSS equivalent. border-radius is close but not identical; use an SVG mask if the shape must match exactly.",
+      "nodeIds": [
+        "I126:12120;1:68"
+      ]
+    },
+    {
+      "kind": "mixed-fills",
+      "count": 1,
+      "detail": "Fills differ across this node's children. Read each child rather than the parent.",
+      "nodeIds": [
+        "126:12235"
+      ]
+    }
+  ]
+}

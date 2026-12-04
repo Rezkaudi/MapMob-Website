@@ -1,0 +1,561 @@
+- screen · "Home page" · 1512×5114  #126:11846
+  - image · "Frame 1000002489" · 1512×774  #126:11847
+    - container · "Frame 1000002490" · 1512×580  #126:11848
+      - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11850
+        - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip.svg  #126:11851
+        - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11853
+        - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11854
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11856
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-2.svg  #126:11857
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11859
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11860
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11862
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-3.svg  #126:11863
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11865
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11866
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11868
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-4.svg  #126:11869
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11871
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11872
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11874
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-5.svg  #126:11875
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11877
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11878
+  - image · "Frame 1000002907" · 1512×774  #126:11879
+    - container · "Frame 1000002490" · 1512×580  #126:11880
+      - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11882
+        - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-6.svg  #126:11883
+        - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11885
+        - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11886
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11888
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-7.svg  #126:11889
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11891
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11892
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11894
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-8.svg  #126:11895
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11897
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11898
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11900
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-9.svg  #126:11901
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11903
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11904
+    - container · "Main Outer Circle/Pin Body" · 60×60 · row  #126:11906
+      - icon · "Bottom Anchor Needle Tip" · 12×12 · assets/icons/bottom-anchor-needle-tip-10.svg  #126:11907
+      - image · "Inner Image Placeholder Preview" · 54×54 · row  #126:11909
+      - container · "Main Outer Circle/Pin Body:shadow" · 60×60  #126:11910
+  - container · "Frame 1000002488" · 896×297 · column/32  #126:11911
+    - container · "Frame 1000002487" · 571×201 · column/24  #126:11912
+      - container · "Frame 1000002486" · 511×148 · column  #126:11913
+        - text · "اكتشف أفضل الأماكن" · 511×74 · “اكتشف أفضل الأماكن”  #126:11914
+        - text · "من حولك" · 511×74 · “من حولك”  #126:11915
+      - text · "مطاعم ،مقاهي ،صيدليات،ومتاجر قريبة منك كلها في مكان واحد وبأدق التفاصيل." · 571×29 · “مطاعم ،مقاهي ،صيدليات،ومتاجر قريبة منك ك…”  #126:11916
+    - input · "Search Bar Card" · 896×64 · row/4  #126:11917
+      - input · "Search Bar Card:shadow" · 896×64  #126:11918
+      - button · "Button" · 118×44 · row/4  #126:11919
+        - section · "Container" · 30×20 · column  #126:11920
+          - text · "ابحث" · 30×20 · “ابحث”  #126:11921
+        - icon · "bitcoin-icons:search-outline" · 24×24 · assets/icons/bitcoin-icons-search-outline.svg  #126:11922
+      - container · "Background" · 128×48 · row/4  #126:11926
+        - container · "Options" · 76×20 · column  #126:11927
+          - section · "Container" · 56×17 · column  #126:11928
+            - text · "المحافظة" · 59×15 · “المحافظة”  #126:11929
+        - container · "icons/Curved/Arrow - Right 2" · 16×16 · <icons/Curved/Arrow - Right 2>  #126:11930
+          - icon · "icons/Curved/Arrow - Right 2" · 16×16 · assets/icons/icons-curved-arrow-right-2.svg  #I126:11930;503:10343
+      - container · "Background" · 150×48 · row/4  #126:11931
+        - container · "Options" · 97×20 · column  #126:11932
+          - section · "Container" · 77×17 · column  #126:11933
+            - text · "جميع التصنيفات" · 97×15 · “جميع التصنيفات”  #126:11934
+        - container · "icons/Curved/Arrow - Right 2" · 16×16 · <icons/Curved/Arrow - Right 2>  #126:11935
+          - icon · "icons/Curved/Arrow - Right 2" · 16×16 · assets/icons/icons-curved-arrow-right-2.svg  #I126:11935;503:10343
+      - container · "Background" · 472×48 · row/4  #126:11936
+        - input · "Input" · 440×23 · column  #126:11937
+          - section · "Container" · 440×19 · column  #126:11938
+            - text · "ما الذي تبحث عنه؟ (مطعم، مقهى، صيدلية...)" · 292×19 · “ما الذي تبحث عنه؟ (مطعم، مقهى، صيدلية...…”  #126:11939
+  - container · "Vector 19" · 113×203  #126:11940
+  - container · "Frame 1000002485" · 1270×44 · row/277  #126:11941
+    - container · "Frame 1000002484" · 322×44 · row/60  #126:11942
+      - container · "Frame 1000002483" · 193×44 · row/24  #126:11943
+        - button · "Frame 1000002480" · 94×44 · row/10  #126:11944
+          - text · "إنشاء حساب" · 72×26 · “إنشاء حساب”  #126:11945
+        - text · "تسجيل دخول" · 75×26 · “تسجيل دخول”  #126:11946
+      - container · "Frame 1000002482" · 69×26 · row/2  #126:11947
+        - icon · "iconoir:language" · 20×20 · assets/icons/iconoir-language.svg  #126:11948
+        - container · "Frame 1000002480" · 47×26 · row/2  #126:11952
+          - text · "عربي" · 29×26 · “عربي”  #126:11953
+          - container · "icons/Curved/Arrow - Right 2" · 16×16 · <icons/Curved/Arrow - Right 2>  #126:11954
+            - icon · "icons/Curved/Arrow - Right 2" · 16×16 · assets/icons/icons-curved-arrow-right-2-2.svg  #I126:11954;503:10343
+    - section · "Group 2036" · 168×43  #126:11955
+      - icon · "location-search-symbol 1" · 32×32 · assets/icons/location-search-symbol-1.svg  #126:11956
+      - text · "MapMob" · 130×36 · “MapMob”  #126:11959
+    - list · "Frame 1000002481" · 308×31 · row/24  #126:11960
+      - nav · "navbar" · 80×31 · column/5 · <Property 1=Default>  #126:11961
+        - text · "الرئيسية" · 80×26 · “حمل التطبيق”  #I126:11961;333:1829
+        - divider · "Line 6" · 80×0  #I126:11961;333:1833
+      - nav · "navbar" · 52×31 · column/5 · <Property 1=Default>  #126:11962
+        - text · "الرئيسية" · 52×26 · “العروض”  #I126:11962;333:1829
+        - divider · "Line 6" · 52×0  #I126:11962;333:1833
+      - nav · "navbar" · 52×31 · column/5 · <Property 1=Default>  #126:11963
+        - text · "الرئيسية" · 52×26 · “الأماكن”  #I126:11963;333:1829
+        - divider · "Line 6" · 52×0  #I126:11963;333:1833
+      - nav · "navbar" · 52×31 · column/5 · <Property 1=Default>  #126:11964
+        - text · "الرئيسية" · 52×26 · “الرئيسية”  #I126:11964;333:1829
+        - divider · "Line 6" · 52×0  #I126:11964;333:1833
+  - container · "Frame 1000002506" · 1504×369 · column/40  #126:11965
+    - container · "Frame 1000002505" · 1276×40 · row/1145  #126:11966
+      - container · "Frame 1000002504" · 104×40 · row/24  #126:11967
+        - section · "Group 1000002744" · 40×40  #126:11968
+          - icon · "Ellipse 676" · 40×40 · assets/icons/ellipse-676.svg  #126:11969
+          - container · "icons/Curved/Arrow - Right 2" · 18×18 · <icons/Curved/Arrow - Right 2>  #126:11970
+            - icon · "icons/Curved/Arrow - Right 2" · 18×18 · assets/icons/icons-curved-arrow-right-2-3.svg  #I126:11970;503:10343
+        - section · "Group 1000002745" · 40×40  #126:11971
+          - icon · "Ellipse 677" · 40×40 · assets/icons/ellipse-677.svg  #126:11972
+          - container · "icons/Curved/Arrow - Right 3" · 18×18 · <icons/Curved/Arrow - Right 2>  #126:11973
+            - icon · "icons/Curved/Arrow - Right 2" · 18×18 · assets/icons/icons-curved-arrow-right-2-4.svg  #I126:11973;503:10343
+      - text · "الفئات" · 85×38 · “الفئات”  #126:11974
+    - list · "Frame 1000002503" · 1504×289 · row/40  #126:11975
+      - container · "Frame 1000002502" · 160×289 · column/12  #126:11976
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11977
+          - container · "Frame 1000002492" · 160×240  #I126:11977;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11977;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11977;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11977;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11977;365:1880
+                  - icon · "Vector" · 16×14  #I126:11977;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11977;365:1878
+        - text · "عيادات طبية" · 160×37 · “عيادات طبية”  #126:11978
+      - container · "Frame 1000002504" · 160×280 · column/16  #126:11979
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11980
+          - container · "Frame 1000002492" · 160×240  #I126:11980;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11980;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11980;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11980;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11980;365:1880
+                  - icon · "Vector" · 16×14  #I126:11980;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11980;365:1878
+        - text · "عيادات طبية" · 160×24 · “عيادات طبية”  #126:11981
+      - container · "Frame 1000002503" · 160×280 · column/16  #126:11982
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11983
+          - container · "Frame 1000002492" · 160×240  #I126:11983;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11983;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11983;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11983;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11983;365:1880
+                  - icon · "Vector" · 16×14  #I126:11983;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11983;365:1878
+        - text · "ألبسة" · 160×24 · “ألبسة”  #126:11984
+      - container · "Frame 1000002501" · 160×280 · column/16  #126:11985
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11986
+          - container · "Frame 1000002492" · 160×240  #I126:11986;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11986;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11986;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11986;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11986;365:1880
+                  - icon · "Vector" · 16×14  #I126:11986;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11986;365:1878
+        - text · "مقاهي" · 160×24 · “مقاهي”  #126:11987
+      - container · "Frame 1000002500" · 160×280 · column/16  #126:11988
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11989
+          - container · "Frame 1000002492" · 160×240  #I126:11989;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11989;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11989;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11989;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11989;365:1880
+                  - icon · "Vector" · 16×14  #I126:11989;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11989;365:1878
+        - text · "سوبرماركت" · 160×24 · “سوبرماركت”  #126:11990
+      - container · "Frame 1000002499" · 160×280 · column/16  #126:11991
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11992
+          - container · "Frame 1000002492" · 160×240  #I126:11992;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11992;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11992;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11992;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11992;365:1880
+                  - icon · "Vector" · 16×14  #I126:11992;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11992;365:1878
+        - text · "الكترونيات" · 160×24 · “الكترونيات”  #126:11993
+      - container · "Frame 1000002498" · 160×280 · column/16  #126:11994
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11995
+          - container · "Frame 1000002492" · 160×240  #I126:11995;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11995;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11995;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11995;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11995;365:1880
+                  - icon · "Vector" · 16×14  #I126:11995;365:1881
+              - text · "أكتر من 100 صيدلية" · 110×26 · “أكتر من 100 مطعم”  #I126:11995;365:1878
+        - text · "صيدليات" · 160×24 · “صيدليات”  #126:11996
+      - container · "Frame 1000002497" · 160×280 · column/16  #126:11997
+        - image · "category" · 160×240 · <Property 1=Default>  #126:11998
+          - container · "Frame 1000002492" · 160×240  #I126:11998;365:1875
+            - container · "Frame 1000002496" · 110×63 · column  #I126:11998;365:1883
+              - container · "Frame 1000002495" · 81×37 · row/8  #I126:11998;365:1882
+                - text · "تصفح" · 49×37 · “تصفح”  #I126:11998;365:1877
+                - icon · "akar-icons:arrow-right" · 24×24  #I126:11998;365:1880
+                  - icon · "Vector" · 16×14  #I126:11998;365:1881
+              - text · "أكتر من 100 مطعم" · 110×26 · “أكتر من 100 مطعم”  #I126:11998;365:1878
+        - text · "مطاعم" · 160×24 · “مطاعم”  #126:11999
+  - container · "Frame 1000002517" · 1271×678 · column/32  #126:12000
+    - section · "Group 1000002746" · 1276×72  #126:12001
+      - container · "Vector" · 123×26  #126:12002
+      - text · "أماكن مميزة على MapMob" · 446×44 · “أماكن مميزة على MapMob”  #126:12003
+      - text · "رؤية الكل" · 68×16 · “رؤية الكل”  #126:12004
+    - list · "Frame 1000002521" · 524×44 · row/16  #126:12005
+      - button · "Frame 1000002520" · 72×44 · row/10  #126:12006
+        - text · "نوادي" · 40×16 · “نوادي”  #126:12007
+      - button · "Frame 1000002524" · 89×44 · row/10  #126:12008
+        - text · "صالونات" · 57×16 · “صالونات”  #126:12009
+      - button · "Frame 1000002523" · 73×44 · row/10  #126:12010
+        - text · "مولات" · 41×16 · “مولات”  #126:12011
+      - button · "Frame 1000002522" · 70×44 · row/10  #126:12012
+        - text · "فنادق" · 38×16 · “فنادق”  #126:12013
+      - button · "Frame 1000002521" · 79×44 · row/10  #126:12014
+        - text · "مطاعم" · 47×16 · “مطاعم”  #126:12015
+      - button · "Frame 1000002519" · 61×44 · row/10  #126:12016
+        - text · "الكل" · 29×16 · “الكل”  #126:12017
+    - container · "Frame 1000002516" · 1271×442 · column/24  #126:12018
+      - list · "Frame 1000002514" · 1271×360 · row/24  #126:12019
+        - card · "PLACE CARD 4" · 300×360  #126:12020
+          - container · "Frame 1000002508" · 300×360  #126:12021
+          - container · "Frame 1000002509" · 300×198  #126:12022
+            - button · "Frame 12342" · 272×42 · row/10  #126:12023
+              - text · "اكتشف" · 79×30 · “اكتشف”  #126:12024
+            - container · "Frame 1000002513" · 272×118 · column/16  #126:12025
+              - container · "Frame 1000002510" · 272×30 · row/96  #126:12026
+                - button · "Frame 12341" · 83×24 · row/10  #126:12027
+                  - text · "محلات تجارية" · 70×12 · “محلات تجارية”  #126:12028
+                - text · "مول الحمرات" · 91×30 · “مول الحمرات”  #126:12029
+              - container · "Frame 1000002512" · 272×72 · column/12  #126:12030
+                - text · "أحد مطاعم الوجبات السريعة الشهيرة يقدم تشكيلة واسعة من الوجبات السريعة ." · 272×40 · “أحد مطاعم الوجبات السريعة الشهيرة يقدم ت…”  #126:12031
+                - container · "Frame 1000002511" · 205×20 · row/4  #126:12032
+                  - text · "طرطوس،طرطوس المدينة،شارع هنانو" · 185×20 · “طرطوس،طرطوس المدينة،شارع هنانو”  #126:12033
+                  - icon · "carbon:location" · 16×16 · assets/icons/carbon-location.svg  #126:12034
+          - icon · "Frame 1000002518" · 40×40 · assets/icons/frame-1000002518.svg  #126:12037
+        - card · "PLACE CARD 3" · 300×360  #126:12040
+          - container · "Frame 1000002508" · 300×360  #126:12041
+          - container · "Frame 1000002509" · 300×198  #126:12042
+            - button · "Frame 12342" · 272×42 · row/10  #126:12043
+              - text · "اكتشف" · 79×30 · “اكتشف”  #126:12044
+            - container · "Frame 1000002513" · 272×118 · column/16  #126:12045
+              - container · "Frame 1000002510" · 272×30 · row/96  #126:12046
+                - button · "Frame 12341" · 64×24 · row/10  #126:12047
+                  - text · "فنادق" · 33×12 · “فنادق”  #126:12048
+                - text · "فندق رويال ان" · 100×30 · “فندق رويال ان”  #126:12049
+              - container · "Frame 1000002512" · 272×72 · column/12  #126:12050
+                - text · "أحد مطاعم الوجبات السريعة الشهيرة يقدم تشكيلة واسعة من الوجبات السريعة ." · 272×40 · “أحد مطاعم الوجبات السريعة الشهيرة يقدم ت…”  #126:12051
+                - container · "Frame 1000002511" · 205×20 · row/4  #126:12052
+                  - text · "طرطوس،طرطوس المدينة،شارع هنانو" · 185×20 · “طرطوس،طرطوس المدينة،شارع هنانو”  #126:12053
+                  - icon · "carbon:location" · 16×16 · assets/icons/carbon-location.svg  #126:12054
+          - icon · "Frame 1000002518" · 40×40 · assets/icons/frame-1000002518-2.svg  #126:12057
+        - card · "PLACE CARD 1" · 300×360  #126:12060
+          - container · "Frame 1000002508" · 300×360  #126:12061
+          - container · "Frame 1000002509" · 300×198  #126:12062
+            - button · "Frame 12342" · 272×42 · row/10  #126:12063
+              - text · "اكتشف" · 79×30 · “اكتشف”  #126:12064
+            - container · "Frame 1000002513" · 272×118 · column/16  #126:12065
+              - container · "Frame 1000002510" · 272×30 · row/96  #126:12066
+                - button · "Frame 12341" · 64×24 · row/10  #126:12067
+                  - text · "حلويات" · 38×12 · “حلويات”  #126:12068
+                - text · "حلويات كاندي" · 98×30 · “حلويات كاندي”  #126:12069
+              - container · "Frame 1000002512" · 272×72 · column/12  #126:12070
+                - text · "أحد مطاعم الوجبات السريعة الشهيرة يقدم تشكيلة واسعة من الوجبات السريعة ." · 272×40 · “أحد مطاعم الوجبات السريعة الشهيرة يقدم ت…”  #126:12071
+                - container · "Frame 1000002511" · 205×20 · row/4  #126:12072
+                  - text · "طرطوس،طرطوس المدينة،شارع هنانو" · 185×20 · “طرطوس،طرطوس المدينة،شارع هنانو”  #126:12073
+                  - icon · "carbon:location" · 16×16 · assets/icons/carbon-location.svg  #126:12074
+          - icon · "Frame 1000002518" · 40×40 · assets/icons/frame-1000002518-3.svg  #126:12077
+        - card · "PLACE CARD 2" · 300×360  #126:12080
+          - container · "Frame 1000002508" · 300×360  #126:12081
+          - container · "Frame 1000002509" · 300×198  #126:12082
+            - button · "Frame 12342" · 272×42 · row/10  #126:12083
+              - text · "اكتشف" · 79×30 · “اكتشف”  #126:12084
+            - container · "Frame 1000002513" · 272×118 · column/16  #126:12085
+              - container · "Frame 1000002510" · 272×30 · row/96  #126:12086
+                - button · "Frame 12341" · 64×24 · row/10  #126:12087
+                  - text · "مطاعم" · 37×12 · “مطاعم”  #126:12088
+                - text · "مطعم الشيف مان" · 129×30 · “مطعم الشيف مان”  #126:12089
+              - container · "Frame 1000002512" · 272×72 · column/12  #126:12090
+                - text · "أحد مطاعم الوجبات السريعة الشهيرة يقدم تشكيلة واسعة من الوجبات السريعة ." · 272×40 · “أحد مطاعم الوجبات السريعة الشهيرة يقدم ت…”  #126:12091
+                - container · "Frame 1000002511" · 205×20 · row/4  #126:12092
+                  - text · "طرطوس،طرطوس المدينة،شارع هنانو" · 185×20 · “طرطوس،طرطوس المدينة،شارع هنانو”  #126:12093
+                  - icon · "carbon:location" · 16×16 · assets/icons/carbon-location.svg  #126:12094
+          - icon · "Frame 1000002518" · 40×40 · assets/icons/frame-1000002518-4.svg  #126:12097
+      - container · "Frame 1000002515" · 234×58 · row/24  #126:12100
+        - icon · "boxicons:arrow-in-down-left-circle-filled" · 40×40 · assets/icons/boxicons-arrow-in-down-left-circle-filled.svg  #126:12101
+        - text · "رؤية المزيد" · 72×16 · “رؤية المزيد”  #126:12104
+        - icon · "boxicons:arrow-in-down-left-circle-filled" · 40×40 · assets/icons/boxicons-arrow-in-down-left-circle-filled-2.svg  #126:12105
+  - container · "Frame 1000002532" · 1512×752  #126:12108
+    - section · "Group 1000002747" · 186×88  #126:12109
+      - text · "عروض مميزة" · 178×32 · “عروض مميزة”  #126:12110
+      - container · "Vector" · 169×34  #126:12111
+    - card · "offer card" · 1474×800 · <Property 1=Default>  #126:12112
+      - image · "عرض4" · 500×500  #I126:12112;414:2299
+        - button · "Frame 1000002526" · 185×72 · column/10  #I126:12112;414:2300
+          - text · "شامبو سنسيك" · 135×22 · “شامبو سنسيك”  #I126:12112;414:2301
+          - text · "سوبر ماركت النور" · 104×14 · “سوبر ماركت النور”  #I126:12112;414:2302
+        - button · "Frame 12342" · 290×42 · row/10  #I126:12112;414:2303
+          - text · "اكتشف" · 79×30 · “اكتشف”  #I126:12112;414:2304
+      - container · "Frame 1000002528" · 392×408  #I126:12112;414:2305
+        - container · "Frame 1000002527" · 320×408  #I126:12112;414:2306
+          - image · "عرض1" · 320×400  #I126:12112;414:2307
+            - button · "Frame 1000002526" · 164×72 · column/10  #I126:12112;414:2308
+              - text · "فيلر شفاه" · 93×22 · “فيلر شفاه”  #I126:12112;414:2309
+              - text · "مركز الجمال الطبي" · 114×14 · “مركز الجمال الطبي”  #I126:12112;414:2310
+            - button · "Frame 12342" · 290×42 · row/10  #I126:12112;414:2311
+              - text · "اكتشف" · 79×30 · “اكتشف”  #I126:12112;414:2312
+          - image · "عرض 2" · 320×400  #I126:12112;414:2313
+            - button · "Frame 1000002526" · 205×72 · column/10  #I126:12112;414:2314
+              - text · "Galaxy A55 Altra" · 155×22 · “Galaxy A55 Altra”  #I126:12112;414:2315
+              - text · "معرض البلال" · 78×14 · “معرض البلال”  #I126:12112;414:2316
+            - button · "Frame 12342" · 290×42 · row/10  #I126:12112;414:2317
+              - text · "اكتشف" · 79×30 · “اكتشف”  #I126:12112;414:2318
+          - image · "عرض3" · 320×400  #I126:12112;414:2319
+            - button · "Frame 1000002526" · 168×72 · column/10  #I126:12112;414:2320
+              - text · "شاورما لحمة" · 118×22 · “شاورما لحمة”  #I126:12112;414:2321
+              - text · "مطعم الطيب" · 84×14 · “مطعم الطيب”  #I126:12112;414:2322
+            - button · "Frame 12342" · 290×42 · row/10  #I126:12112;414:2323
+              - text · "اكتشف" · 79×30 · “اكتشف”  #I126:12112;414:2324
+          - image · "عرض4" · 320×400  #I126:12112;414:2325
+            - button · "Frame 1000002526" · 185×72 · column/10  #I126:12112;414:2326
+              - text · "شامبو سنسيك" · 135×22 · “شامبو سنسيك”  #I126:12112;414:2327
+              - text · "سوبر ماركت النور" · 104×14 · “سوبر ماركت النور”  #I126:12112;414:2328
+            - button · "Frame 12342" · 290×42 · row/10  #I126:12112;414:2329
+              - text · "اكتشف" · 79×30 · “اكتشف”  #I126:12112;414:2330
+        - container · "Frame 1000002519" · 68×68  #I126:12112;414:2331
+          - container · "icons/Curved/Arrow - Right 2" · 40×40 · <icons/Curved/Arrow - Right 2>  #I126:12112;414:2332
+            - icon · "icons/Curved/Arrow - Right 2" · 40×40 · assets/icons/icons-curved-arrow-right-2-5.svg  #I126:12112;414:2332;503:10343
+        - container · "Frame 1000002520" · 68×68  #I126:12112;414:2333
+          - container · "icons/Curved/Arrow - Right 2" · 40×40 · <icons/Curved/Arrow - Right 2>  #I126:12112;414:2334
+            - icon · "icons/Curved/Arrow - Right 2" · 40×40 · assets/icons/icons-curved-arrow-right-2-6.svg  #I126:12112;414:2334;503:10343
+  - container · "Frame 1000002530" · 1512×762  #126:12113
+    - container · "Vector 624" · 668×720  #126:12114
+    - image · "Rectangle 2" · 180×210  #126:12116
+    - image · "Rectangle 3" · 240×266  #126:12118
+    - container · "Vector 625" · 1075×780  #126:12119
+    - container · "iPhone 13 Pro" · 335×692 · <Color=Silver>  #126:12120
+      - image · "Screen" · 299×662  #I126:12120;1:68
+      - image · "Silver" · 335×692  #I126:12120;1:69
+    - image · "Rectangle 4" · 260×310  #126:12121
+    - image · "Rectangle 5" · 180×200  #126:12122
+    - text · "حمل التطبيق الآن" · 234×38 · “حمل التطبيق الآن”  #126:12123
+    - section · "Container" · 396×73 · row/16  #126:12124
+      - button · "Button" · 184×57 · row/12  #126:12125
+        - icon · "bi:apple" · 28×28 · assets/icons/bi-apple.svg  #126:12126
+        - section · "Container" · 80×33 · column  #126:12130
+          - section · "Container" · 80×13 · column  #126:12131
+            - text · "Text" · 80×13 · “Download on the”  #126:12132
+          - section · "Container" · 80×20 · column  #126:12133
+            - text · "App Store" · 79×20 · “App Store”  #126:12134
+      - button · "Button" · 196×57 · row/11.99  #126:12135
+        - icon · "thesvg-color:google-play" · 26×28 · assets/icons/thesvg-color-google-play.svg  #126:12136
+        - section · "Container" · 94×33 · column  #126:12141
+          - section · "Container" · 94×13 · column  #126:12142
+            - text · "Text" · 40×13 · “Get it on”  #126:12143
+          - section · "Container" · 94×20 · column  #126:12144
+            - text · "Text" · 94×20 · “Google Play”  #126:12145
+  - container · "Frame 1000002531" · 1512×400  #126:12146
+    - container · "Vector 626" · 1075×780  #126:12147
+    - list · "Frame 1000002866" · 965×218 · row/80  #126:12148
+      - container · "Frame 1000002862" · 175×164 · column/24  #126:12149
+        - container · "Frame 1000002860" · 46×30 · column/4  #126:12150
+          - text · "اتصل بنا" · 74×26 · “اتصل بنا ”  #126:12151
+          - icon · "Line 10" · 23×0 · assets/icons/line-10.svg  #126:12152
+        - list · "Frame 1000002861" · 175×110 · column/16  #126:12153
+          - container · "Frame 1000002870" · 118×26 · row/4  #126:12154
+            - text · "0945678899" · 96×26 · “0945678899”  #126:12155
+            - icon · "ant-design:phone-outlined" · 18×18 · assets/icons/ant-design-phone-outlined.svg  #126:12156
+          - container · "Frame 1000002871" · 175×26 · row/4  #126:12158
+            - text · "mabmob@gmail.com" · 153×26 · “mabmob@gmail.com”  #126:12159
+            - icon · "griddy-icons:email" · 18×18 · assets/icons/griddy-icons-email.svg  #126:12160
+          - container · "Frame 1000002872" · 175×26 · row/4  #126:12162
+            - text · "سوريا،طرطوس" · 153×26 · “سوريا،طرطوس”  #126:12163
+            - icon · "carbon:location" · 18×18 · assets/icons/carbon-location-2.svg  #126:12164
+      - container · "Frame 1000002865" · 144×166 · column/24  #126:12167
+        - container · "Frame 1000002863" · 40×32 · column/6  #126:12168
+          - text · "الدعم" · 40×26 · “الدعم”  #126:12169
+          - icon · "Line 11" · 24×0 · assets/icons/line-11.svg  #126:12170
+        - list · "Frame 1000002864" · 144×110 · column/16  #126:12171
+          - text · "من نحن" · 144×26 · “من نحن”  #126:12172
+          - text · "الأسئلة الشائعة" · 144×26 · “الأسئلة الشائعة”  #126:12173
+          - text · "تواصل معنا" · 144×26 · “تواصل معنا”  #126:12174
+      - container · "Frame 1000002859" · 90×208 · column/24  #126:12175
+        - container · "Frame 1000002858" · 90×32 · column/6  #126:12176
+          - text · "روابط سريعة" · 107×26 · “روابط سريعة”  #126:12177
+          - icon · "Line 9" · 40×0 · assets/icons/line-9.svg  #126:12178
+        - list · "Frame 1000002857" · 90×152 · column/16  #126:12179
+          - text · "الرئيسية" · 90×26 · “الرئيسية”  #126:12180
+          - text · "الأماكن" · 90×26 · “الأماكن”  #126:12181
+          - text · "العروض" · 90×26 · “العروض”  #126:12182
+          - text · "حمل التطبيق" · 90×26 · “حمل التطبيق”  #126:12183
+      - container · "Frame 1000002856" · 316×218 · column/24  #126:12184
+        - container · "Frame 1000002893" · 316×154 · column/16  #126:12185
+          - section · "Group 2037" · 159×60  #126:12186
+            - icon · "location-search-symbol 1" · 32×32 · assets/icons/location-search-symbol-1-2.svg  #126:12187
+            - text · "MapMob" · 123×60 · “MapMob”  #126:12190
+          - text · "دليلك لاكتشاف أفضل الاماكن من حولك:مطاعم ،مقاهي،عيادات ومتاجر قريبة منك،كلها في مكان واحد وبأدق التفاصيل" · 316×78 · “دليلك لاكتشاف أفضل الاماكن من حولك:مطاعم…”  #126:12191
+        - list · "Frame 1000002535" · 196×40 · row/12  #126:12192
+          - icon · "Frame 1000002519" · 40×40 · assets/icons/frame-1000002519.svg  #126:12193
+          - icon · "Frame 1000002525" · 40×40 · assets/icons/frame-1000002525.svg  #126:12196
+          - icon · "Frame 1000002524" · 40×40 · assets/icons/frame-1000002524.svg  #126:12199
+          - icon · "Frame 1000002523" · 40×40 · assets/icons/frame-1000002523.svg  #126:12202
+    - container · "Vector 627" · 1075×780  #126:12205
+    - container · "Frame 1000002867" · 1512×80  #126:12206
+  - container · "Frame 1000002887" · 1110×336 · row/32  #126:12207
+    - container · "Frame 1000002881" · 602×336  #126:12208
+      - container · "Frame 1000002874" · 540×100  #126:12209
+        - container · "Frame 1000002880" · 496×60 · row/12  #126:12210
+          - container · "Frame 1000002879" · 371×58 · column/8  #126:12211
+            - text · "كل الأماكن بمكان واحد" · 371×25 · “كل الأماكن بمكان واحد”  #126:12212
+            - text · "نعرض لك الأماكن القريبة لموقعك أو لأي عنوان تريده ." · 371×25 · “نعرض لك الأماكن القريبة لموقعك أو لأي عن…”  #126:12213
+          - icon · "Frame 1000002878" · 60×60 · assets/icons/frame-1000002878.svg  #126:12214
+      - container · "Frame 1000002878" · 540×100  #126:12217
+        - container · "Frame 1000002880" · 496×60 · row/12  #126:12218
+          - container · "Frame 1000002879" · 371×58 · column/8  #126:12219
+            - text · "عروض و خصومات" · 371×25 · “عروض و خصومات”  #126:12220
+            - text · "اكتشف أحدث العروض للمتاجر القريبة منك قبل أن تفوتك." · 387×25 · “اكتشف أحدث العروض للمتاجر القريبة منك قب…”  #126:12221
+          - icon · "Frame 1000002878" · 60×60 · assets/icons/frame-1000002878-2.svg  #126:12222
+      - container · "Frame 1000002879" · 540×100  #126:12225
+        - container · "Frame 1000002880" · 496×60 · row/12  #126:12226
+          - container · "Frame 1000002879" · 371×58 · column/8  #126:12227
+            - text · "تقييمات المستخدمين" · 371×25 · “تقييمات المستخدمين”  #126:12228
+            - text · "اختر بثقة بناء على تجارب الناس الحقيقية وشاركنا رأيك." · 371×25 · “اختر بثقة بناء على تجارب الناس الحقيقية …”  #126:12229
+          - icon · "Frame 1000002878" · 60×60 · assets/icons/frame-1000002878-3.svg  #126:12230
+    - container · "Frame 1000002886" · 476×158 · column/40  #126:12234
+      - text · "لماذا نحن؟" · 476×38 · “لماذا نحن؟”  #126:12235
+      - text · "كل ما تحتاجه لاكتشاف المكان المناسب أينما تكون، خطوات بسيطة لتصل إلى وجهتك بدون إضاعة وقت" · 476×80 · “كل ما تحتاجه لاكتشاف المكان المناسب أينم…”  #126:12236
+  - container · "Frame 1000002889" · 1512×136  #126:12237
+    - container · "Frame 1000002888" · 1512×136  #126:12238
+    - list · "Frame 1000002885" · 1110×88 · row/24  #126:12239
+      - container · "Frame 1000002884" · 135×88 · column/8  #126:12240
+        - text · "+23" · 135×40 · “+23”  #126:12241
+        - text · "تصنيق" · 73×40 · “تصنيق”  #126:12242
+      - container · "Frame 1000002883" · 135×88 · column/8  #126:12243
+        - text · "24" · 135×40 · “24”  #126:12244
+        - text · "محافظة" · 91×40 · “محافظة”  #126:12245
+      - container · "Frame 1000002885" · 135×88 · column/8  #126:12246
+        - text · "+3000" · 135×40 · “+3000”  #126:12247
+        - text · "مستخدم" · 96×40 · “مستخدم”  #126:12248
+      - container · "Frame 1000002882" · 135×88 · column/8  #126:12249
+        - text · "+1400" · 135×40 · “+1400 ”  #126:12250
+        - text · "مكان مسجّل" · 135×40 · “مكان مسجّل”  #126:12251
+  - section · "Section - SupportCtaBanner" · 1110×168 · column  #126:12252
+    - container · "Background decorative patterns" · 240×240  #126:12253
+    - container · "Overlay+Blur" · 240×240  #126:12254
+    - section · "Container" · 1014×76 · row/32.48  #126:12255
+      - section · "Container" · 238×54 · row/16  #126:12256
+        - container · "Link - Join as Service Provider" · 238×54 · row/8  #126:12257
+          - icon · "SVG" · 16×16 · assets/icons/svg.svg  #126:12258
+          - section · "Container" · 164×24 · column  #126:12260
+            - text · "Text" · 164×24 · “انضم إلينا كمقدم خدمة”  #126:12261
+      - section · "Container" · 469×76 · column/12  #126:12262
+        - heading · "Heading 2" · 469×36 · column  #126:12263
+          - text · "عندك محل أو خدمة؟خلي الناس توصلك" · 469×36 · “عندك محل أو خدمة؟خلي الناس توصلك”  #126:12264
+        - section · "Container" · 469×26 · column  #126:12265
+          - text · "سجل مكانك على MapMob ليظهر لكل من بالقرب منك." · 355×26 · “سجل مكانك على MapMob ليظهر لكل من بالقرب…”  #126:12266
+  - container · "Frame 1000002906" · 1880×152 · column/40  #126:12267
+    - list · "Frame 1000002897" · 1880×152 · row/40  #126:12268
+      - container · "Frame 1000002895" · 120×152 · column/10  #126:12269
+        - container · "Background" · 120×120 · row  #126:12270
+          - container · "Overlay+Shadow" · 120×120  #126:12271
+          - container · "Background" · 114×114 · row  #126:12272
+            - button · "Button" · 110×110 · row  #126:12273
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12274
+          - container · "Margin" · 77×22 · column  #126:12275
+            - section · "Container" · 77×18 · column  #126:12276
+              - text · "صيدلية الحياة" · 77×18 · “صيدلية الحياة”  #126:12277
+      - container · "Frame 1000002902" · 120×152 · column/10  #126:12278
+        - container · "Background" · 120×120 · row  #126:12279
+          - container · "Overlay+Shadow" · 120×120  #126:12280
+          - container · "Background" · 114×114 · row  #126:12281
+            - button · "Button" · 110×110 · row  #126:12282
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12283
+          - container · "Margin" · 77×22 · column  #126:12284
+            - section · "Container" · 77×18 · column  #126:12285
+              - text · "صيدلية الحياة" · 77×18 · “صيدلية الحياة”  #126:12286
+      - container · "Frame 1000002903" · 120×152 · column/10  #126:12287
+        - container · "Background" · 120×120 · row  #126:12288
+          - container · "Overlay+Shadow" · 120×120  #126:12289
+          - container · "Background" · 114×114 · row  #126:12290
+            - button · "Button" · 110×110 · row  #126:12291
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12292
+          - container · "Margin" · 77×22 · column  #126:12293
+            - section · "Container" · 77×18 · column  #126:12294
+              - text · "صيدلية الحياة" · 77×18 · “صيدلية الحياة”  #126:12295
+      - container · "Frame 1000002904" · 120×152 · column/10  #126:12296
+        - container · "Background" · 120×120 · row  #126:12297
+          - container · "Overlay+Shadow" · 120×120  #126:12298
+          - container · "Background" · 114×114 · row  #126:12299
+            - button · "Button" · 110×110 · row  #126:12300
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12301
+          - container · "Margin" · 80×22 · column  #126:12302
+            - section · "Container" · 80×18 · column  #126:12303
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12304
+      - container · "Frame 1000002905" · 120×152 · column/10  #126:12305
+        - container · "Background" · 120×120 · row  #126:12306
+          - container · "Overlay+Shadow" · 120×120  #126:12307
+          - container · "Background" · 114×114 · row  #126:12308
+            - button · "Button" · 110×110 · row  #126:12309
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12310
+          - container · "Margin" · 80×22 · column  #126:12311
+            - section · "Container" · 80×18 · column  #126:12312
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12313
+      - container · "Frame 1000002899" · 120×152 · column/10  #126:12314
+        - container · "Background" · 120×120 · row  #126:12315
+          - container · "Overlay+Shadow" · 120×120  #126:12316
+          - container · "Background" · 114×114 · row  #126:12317
+            - button · "Button" · 110×110 · row  #126:12318
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12319
+          - container · "Margin" · 80×22 · column  #126:12320
+            - section · "Container" · 80×18 · column  #126:12321
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12322
+      - container · "Frame 1000002900" · 120×152 · column/10  #126:12323
+        - container · "Background" · 120×120 · row  #126:12324
+          - container · "Overlay+Shadow" · 120×120  #126:12325
+          - container · "Background" · 114×114 · row  #126:12326
+            - button · "Button" · 110×110 · row  #126:12327
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12328
+          - container · "Margin" · 80×22 · column  #126:12329
+            - section · "Container" · 80×18 · column  #126:12330
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12331
+      - container · "Frame 1000002901" · 120×152 · column/10  #126:12332
+        - container · "Background" · 120×120 · row  #126:12333
+          - container · "Overlay+Shadow" · 120×120  #126:12334
+          - container · "Background" · 114×114 · row  #126:12335
+            - button · "Button" · 110×110 · row  #126:12336
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12337
+          - container · "Margin" · 80×22 · column  #126:12338
+            - section · "Container" · 80×18 · column  #126:12339
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12340
+      - container · "Frame 1000002896" · 120×152 · column/10  #126:12341
+        - container · "Background" · 120×120 · row  #126:12342
+          - container · "Overlay+Shadow" · 120×120  #126:12343
+          - container · "Background" · 114×114 · row  #126:12344
+            - button · "Button" · 110×110 · row  #126:12345
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12346
+          - container · "Margin" · 80×22 · column  #126:12347
+            - section · "Container" · 80×18 · column  #126:12348
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12349
+      - container · "Frame 1000002897" · 120×152 · column/10  #126:12350
+        - container · "Background" · 120×120 · row  #126:12351
+          - container · "Overlay+Shadow" · 120×120  #126:12352
+          - container · "Background" · 114×114 · row  #126:12353
+            - button · "Button" · 110×110 · row  #126:12354
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12355
+          - container · "Margin" · 80×22 · column  #126:12356
+            - section · "Container" · 80×18 · column  #126:12357
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12358
+      - container · "Frame 1000002898" · 120×152 · column/10  #126:12359
+        - container · "Background" · 120×120 · row  #126:12360
+          - container · "Overlay+Shadow" · 120×120  #126:12361
+          - container · "Background" · 114×114 · row  #126:12362
+            - button · "Button" · 110×110 · row  #126:12363
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12364
+          - container · "Margin" · 80×22 · column  #126:12365
+            - section · "Container" · 80×18 · column  #126:12366
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12367
+      - container · "Frame 1000002894" · 120×152 · column/10  #126:12368
+        - container · "Background" · 120×120 · row  #126:12369
+          - container · "Overlay+Shadow" · 120×120  #126:12370
+          - container · "Background" · 114×114 · row  #126:12371
+            - button · "Button" · 110×110 · row  #126:12372
+        - container · "3. Facebook with Story Ring and New Video State" · 120×22 · column  #126:12373
+          - container · "Margin" · 80×22 · column  #126:12374
+            - section · "Container" · 80×18 · column  #126:12375
+              - text · "صيدلية الحياة" · 80×18 · “صيدلية الحياة”  #126:12376
