@@ -3,7 +3,7 @@ import { provideRouter } from '@angular/router';
 import { HomeContentRepository } from '../../data/home-content.repository';
 import { FakeHomeContentRepository } from '../../testing/fake-home-content.repository';
 import { buildHomeContent, buildPlace } from '../../testing/home-content.builders';
-import { findButton } from '../../testing/render-component';
+import { findButton } from '../../../../shared/testing/render-component';
 import { HomePage } from './home-page';
 
 describe('HomePage', () => {

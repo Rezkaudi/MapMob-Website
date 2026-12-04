@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { DEFAULT_SITE_LINKS, SITE_LINKS } from '../../../../core/config/site-links';
-import { renderComponent } from '../../testing/render-component';
+import { renderComponent } from '../../../../shared/testing/render-component';
 import { AppDownloadSection } from './app-download-section';
 import { APP_SHOWCASE_PHOTOS } from './app-showcase-photos';
 

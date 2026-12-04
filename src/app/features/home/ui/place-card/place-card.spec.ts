@@ -1,5 +1,5 @@
 import { buildPlace } from '../../testing/home-content.builders';
-import { findButton, renderComponent } from '../../testing/render-component';
+import { findButton, renderComponent } from '../../../../shared/testing/render-component';
 import { PlaceCard } from './place-card';
 
 describe('PlaceCard', () => {

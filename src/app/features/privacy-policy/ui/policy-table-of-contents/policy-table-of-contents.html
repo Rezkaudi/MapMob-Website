@@ -1,0 +1,35 @@
+<nav
+  aria-label="محتويات السياسة"
+  class="flex flex-col gap-4 rounded-2xl border border-legal-line bg-white p-6 shadow-xs"
+>
+  <h2
+    class="flex items-center gap-2 border-b border-legal-line pb-2 text-base leading-6 font-bold text-legal-heading"
+  >
+    <img
+      src="/icons/privacy/contents-list.svg"
+      alt=""
+      width="18"
+      height="18"
+      class="size-[18px] shrink-0"
+    />
+    محتويات السياسة
+  </h2>
+  <ul class="flex flex-col gap-1">
+    @for (section of sections(); track section.id) {
+      <li>
+        <a
+          [routerLink]="[]"
+          [fragment]="section.id"
+          [attr.aria-current]="section.id === activeSectionId() ? 'location' : null"
+          class="group flex items-center gap-2 rounded-md px-3 py-2 text-sm leading-5 font-medium text-legal-body transition-colors hover:bg-legal-surface aria-[current=location]:bg-legal-tint aria-[current=location]:text-legal-link"
+        >
+          <span
+            aria-hidden="true"
+            class="size-1.5 shrink-0 rounded-full bg-legal-line group-aria-[current=location]:bg-primary"
+          ></span>
+          {{ section.title }}
+        </a>
+      </li>
+    }
+  </ul>
+</nav>

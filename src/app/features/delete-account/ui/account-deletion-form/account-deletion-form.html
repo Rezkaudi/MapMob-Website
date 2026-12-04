@@ -1,0 +1,182 @@
+<section
+  aria-labelledby="deletion-form-heading"
+  class="flex flex-col gap-6 rounded-2xl border border-legal-line bg-white p-6 shadow-xs sm:p-8"
+>
+  <header class="flex items-center gap-4 border-b border-legal-line pb-4">
+    <img
+      src="/icons/delete-account/form-header.svg"
+      alt=""
+      width="40"
+      height="40"
+      class="size-10 shrink-0"
+    />
+    <div class="flex flex-col">
+      <h2 id="deletion-form-heading" class="text-xl leading-[30px] font-bold text-legal-heading">
+        بيانات طلب حذف الحساب
+      </h2>
+      <p class="text-sm leading-6 text-legal-body">
+        لا يتطلب تقديم هذا الطلب تسجيل الدخول إلى حسابك.
+      </p>
+    </div>
+  </header>
+
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate class="flex flex-col gap-6">
+    <div class="flex flex-col gap-1">
+      <label for="delete-full-name" class="text-[15px] leading-[22px] font-bold text-legal-heading">
+        الاسم الكامل <span aria-hidden="true" class="text-danger">*</span>
+      </label>
+      <input
+        id="delete-full-name"
+        type="text"
+        formControlName="fullName"
+        autocomplete="name"
+        aria-required="true"
+        placeholder="أدخل اسمك الكامل"
+        [attr.aria-invalid]="errorFor('fullName') ? true : null"
+        [attr.aria-describedby]="errorFor('fullName') ? 'delete-full-name-error' : null"
+        class="h-[54px] rounded-xl border border-legal-line bg-white px-4 text-[15px] text-legal-heading outline-none placeholder:text-legal-body focus:border-primary aria-invalid:border-danger"
+      />
+      @if (errorFor('fullName'); as error) {
+        <p id="delete-full-name-error" class="text-sm leading-6 text-danger">{{ error }}</p>
+      }
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <label for="delete-email" class="text-[15px] leading-[22px] font-bold text-legal-heading">
+        البريد الإلكتروني المسجل <span aria-hidden="true" class="text-danger">*</span>
+      </label>
+      <input
+        id="delete-email"
+        type="email"
+        dir="ltr"
+        formControlName="email"
+        autocomplete="email"
+        aria-required="true"
+        placeholder="أدخل البريد الإلكتروني المرتبط بحسابك"
+        [attr.aria-invalid]="errorFor('email') ? true : null"
+        [attr.aria-describedby]="errorFor('email') ? 'delete-email-error' : null"
+        class="h-[54px] rounded-xl border border-legal-line bg-white px-4 text-end text-[15px] text-legal-heading outline-none placeholder:text-legal-body focus:border-primary aria-invalid:border-danger"
+      />
+      @if (errorFor('email'); as error) {
+        <p id="delete-email-error" class="text-sm leading-6 text-danger">{{ error }}</p>
+      }
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <label for="delete-phone" class="text-[15px] leading-[22px] font-bold text-legal-heading">
+        رقم الهاتف المسجل <span aria-hidden="true" class="text-danger">*</span>
+      </label>
+      <div class="flex flex-col gap-2 sm:grid sm:grid-cols-12">
+        <div class="relative sm:col-span-4">
+          <label for="delete-dial-code" class="sr-only">رمز الدولة</label>
+          <select
+            id="delete-dial-code"
+            dir="ltr"
+            formControlName="dialCode"
+            class="h-[46px] w-full cursor-pointer appearance-none rounded-xl border border-legal-line bg-legal-surface ps-3 pe-9 font-mono text-[13px] leading-5 font-medium text-legal-heading outline-none focus:border-primary"
+          >
+            @for (dialCode of dialCodes(); track dialCode.countryCode) {
+              <option [value]="dialCode.dialCode">
+                {{ dialCode.dialCode }} ({{ dialCode.countryCode }})
+              </option>
+            }
+          </select>
+          <img
+            src="/icons/delete-account/chevron-small.svg"
+            alt=""
+            width="20"
+            height="20"
+            class="pointer-events-none absolute top-[13px] right-3 size-5"
+          />
+        </div>
+        <input
+          id="delete-phone"
+          type="tel"
+          formControlName="phoneNumber"
+          autocomplete="tel-national"
+          inputmode="tel"
+          aria-required="true"
+          placeholder="أدخل رقم الهاتف المرتبط بحسابك"
+          [attr.aria-invalid]="errorFor('phoneNumber') ? true : null"
+          [attr.aria-describedby]="errorFor('phoneNumber') ? 'delete-phone-error' : null"
+          class="h-[54px] min-w-0 rounded-xl border border-legal-line bg-white px-4 text-[15px] text-legal-heading outline-none placeholder:text-legal-body focus:border-primary aria-invalid:border-danger sm:col-span-8"
+        />
+      </div>
+      @if (errorFor('phoneNumber'); as error) {
+        <p id="delete-phone-error" class="text-sm leading-6 text-danger">{{ error }}</p>
+      }
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <label for="delete-reason" class="text-[15px] leading-[22px] font-bold text-legal-heading">
+        سبب حذف الحساب (اختياري)
+      </label>
+      <div class="relative">
+        <select
+          id="delete-reason"
+          formControlName="reasonId"
+          class="h-[54px] w-full cursor-pointer appearance-none rounded-xl border border-legal-line bg-white ps-12 pe-4 text-[15px] leading-7 text-legal-heading outline-none focus:border-primary"
+        >
+          <option value="">اختر سبباً (اختياري)</option>
+          @for (reason of reasons(); track reason.id) {
+            <option [value]="reason.id">{{ reason.label }}</option>
+          }
+        </select>
+        <img
+          src="/icons/delete-account/chevron.svg"
+          alt=""
+          width="23"
+          height="23"
+          class="pointer-events-none absolute start-4 top-[15.5px] size-[23px]"
+        />
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-1 pt-1">
+      <div class="flex items-center gap-2 rounded-xl border border-legal-line bg-legal-surface p-4">
+        <input
+          id="delete-confirm"
+          type="checkbox"
+          formControlName="isOwnerConfirmed"
+          aria-required="true"
+          [attr.aria-invalid]="errorFor('isOwnerConfirmed') ? true : null"
+          [attr.aria-describedby]="errorFor('isOwnerConfirmed') ? 'delete-confirm-error' : null"
+          class="size-4 shrink-0 cursor-pointer rounded-md border-checkbox-line accent-danger"
+        />
+        <label for="delete-confirm" class="cursor-pointer text-[15px] leading-7 text-legal-heading">
+          أؤكد أنني صاحب الحساب وأرغب بحذف حسابي والبيانات المرتبطة به.
+        </label>
+      </div>
+      @if (errorFor('isOwnerConfirmed'); as error) {
+        <p id="delete-confirm-error" class="text-sm leading-6 text-danger">{{ error }}</p>
+      }
+    </div>
+
+    @if (errorMessage(); as message) {
+      <p
+        role="alert"
+        class="rounded-xl border border-danger/30 bg-danger-tint p-4 text-[15px] leading-7 text-danger-ink"
+      >
+        {{ message }}
+      </p>
+    }
+
+    <div class="pt-2">
+      <button
+        type="submit"
+        [disabled]="isSubmitting()"
+        [attr.aria-busy]="isSubmitting()"
+        class="flex h-[50px] w-full items-center justify-center gap-2 rounded-xl bg-danger px-6 text-[15px] leading-[22px] font-bold text-white shadow-xs transition-colors hover:bg-danger/90 disabled:cursor-wait disabled:opacity-70"
+      >
+        <img
+          src="/icons/delete-account/trash-white.svg"
+          alt=""
+          width="18"
+          height="18"
+          class="size-[18px]"
+        />
+        تقديم طلب حذف الحساب
+      </button>
+    </div>
+  </form>
+</section>

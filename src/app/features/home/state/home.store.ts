@@ -12,7 +12,7 @@ import { EMPTY, catchError, pipe, switchMap, tap } from 'rxjs';
 import { HomeContentRepository } from '../data/home-content.repository';
 import { HomeContent } from '../models/home-content';
 import { EMPTY_PLACE_SEARCH, PlaceSearch } from '../models/place-search';
-import { RequestStatus } from '../models/request-status';
+import { RequestStatus } from '../../../shared/models/request-status';
 import { filterPlaces } from './filter-places';
 import { countPages, getPage } from './page-of';
 import { wrapIndex } from './wrap-index';

@@ -3,6 +3,7 @@
 @import '@fontsource/tajawal/arabic-400.css';
 @import '@fontsource/tajawal/arabic-500.css';
 @import '@fontsource/tajawal/arabic-700.css';
+@import '@fontsource/tajawal/arabic-800.css';
 @import '@fontsource/tajawal/latin-400.css';
 @import '@fontsource/tajawal/latin-500.css';
 @import '@fontsource/tajawal/latin-700.css';
@@ -15,12 +16,14 @@
 @import '@fontsource/almarai/latin-700.css';
 @import '@fontsource/plus-jakarta-sans/latin-400.css';
 @import '@fontsource/plus-jakarta-sans/latin-700.css';
+@import '@fontsource/jetbrains-mono/latin-500.css';
 
 @theme {
   --font-sans: 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-cairo: 'Cairo', 'Tajawal', system-ui, sans-serif;
   --font-brand: 'Almarai', 'Tajawal', system-ui, sans-serif;
   --font-jakarta: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --color-primary: #0583ec;
   --color-primary-hover: #0470cc;
@@ -39,6 +42,21 @@
   --color-store-badge-text: #fcf9f8;
   --color-cta-text: #e0f2fe;
   --color-footer: #0f172a;
+
+  /* Legal pages (privacy policy, delete account). */
+  --color-legal-heading: #0b1c30;
+  --color-legal-body: #404753;
+  --color-legal-line: #dce3f1;
+  --color-legal-link: #005fae;
+  --color-legal-tint: #ebf1ff;
+  --color-legal-surface: #f1f5f9;
+  --color-legal-info-text: #001c3a;
+  --color-checkbox-line: #717784;
+  --color-danger: #ba1a1a;
+  --color-danger-tint: #ffedea;
+  --color-danger-ink: #410002;
+  --color-warning-tint: #ffeede;
+  --color-warning-ink: #2a1700;
 }
 
 /* Content widths from the design: 1270px for most sections, 1110px for the narrow ones. */
@@ -57,6 +75,17 @@
   position: relative;
   padding-inline: max(1.25rem, (100% - 1270px) / 2);
   scroll-padding-inline: max(1.25rem, (100% - 1270px) / 2);
+}
+
+/* Legal pages: a 976px column, and 1152px for their header and footer. */
+@utility legal-container {
+  width: min(100% - 2.5rem, 976px);
+  margin-inline: auto;
+}
+
+@utility legal-container-wide {
+  width: min(100% - 2rem, 1152px);
+  margin-inline: auto;
 }
 
 @utility scrollbar-hidden {

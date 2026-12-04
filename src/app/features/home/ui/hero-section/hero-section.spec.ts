@@ -1,5 +1,5 @@
 import { PlaceSearch } from '../../models/place-search';
-import { findButton, renderComponent } from '../../testing/render-component';
+import { findButton, renderComponent } from '../../../../shared/testing/render-component';
 import { HeroSection } from './hero-section';
 
 describe('HeroSection', () => {

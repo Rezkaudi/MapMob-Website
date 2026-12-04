@@ -1,4 +1,4 @@
-import { renderComponent } from '../../testing/render-component';
+import { renderComponent } from '../../../../shared/testing/render-component';
 import { StatsBand } from './stats-band';
 
 describe('StatsBand', () => {

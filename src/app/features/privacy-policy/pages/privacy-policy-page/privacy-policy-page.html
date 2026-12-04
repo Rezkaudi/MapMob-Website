@@ -1,0 +1,33 @@
+<app-privacy-policy-header [lastUpdated]="store.lastUpdated()" />
+
+<div class="legal-container py-12">
+  @if (store.hasLoadFailed()) {
+    <p
+      role="alert"
+      class="rounded-xl border border-danger/30 bg-danger-tint p-4 text-[15px] leading-7 text-danger-ink"
+    >
+      تعذر تحميل سياسة الخصوصية. حاول مرة أخرى لاحقاً.
+    </p>
+  }
+
+  @if (store.hasSections()) {
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-start">
+      <app-policy-table-of-contents
+        class="lg:sticky lg:top-6 lg:col-span-4"
+        [sections]="store.sections()"
+        [activeSectionId]="store.activeSectionId()"
+      />
+      <div
+        class="flex flex-col gap-6 lg:col-span-8"
+        appSectionSpy="article[id]"
+        (activeSectionChange)="store.showSection($event)"
+      >
+        @for (section of store.sections(); track section.id) {
+          <app-policy-section-card [section]="section" />
+        }
+      </div>
+    </div>
+  }
+</div>
+
+<app-privacy-contact-banner [email]="contactEmail" />

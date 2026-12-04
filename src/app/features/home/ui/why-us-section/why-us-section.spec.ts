@@ -1,4 +1,4 @@
-import { renderComponent } from '../../testing/render-component';
+import { renderComponent } from '../../../../shared/testing/render-component';
 import { WhyUsSection } from './why-us-section';
 
 describe('WhyUsSection', () => {

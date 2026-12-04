@@ -1,6 +1,6 @@
 import { PlaceFilter } from '../../models/place-filter';
 import { buildPlace } from '../../testing/home-content.builders';
-import { findButton, renderComponent } from '../../testing/render-component';
+import { findButton, renderComponent } from '../../../../shared/testing/render-component';
 import { FeaturedPlacesSection } from './featured-places-section';
 
 describe('FeaturedPlacesSection', () => {

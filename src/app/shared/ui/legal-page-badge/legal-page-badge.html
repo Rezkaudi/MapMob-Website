@@ -1,0 +1,7 @@
+<span
+  class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs leading-[18px] font-medium"
+  [class]="tone() === 'info' ? 'bg-legal-tint text-legal-link' : 'bg-danger-tint text-danger-ink'"
+>
+  <img [src]="iconUrl()" alt="" width="15" height="15" class="size-[15px] shrink-0" />
+  <span dir="ltr">{{ label() }}</span>
+</span>

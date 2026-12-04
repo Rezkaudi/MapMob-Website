@@ -1,5 +1,5 @@
 import { buildOffer } from '../../testing/home-content.builders';
-import { findButton, renderComponent } from '../../testing/render-component';
+import { findButton, renderComponent } from '../../../../shared/testing/render-component';
 import { FeaturedOffersSection } from './featured-offers-section';
 
 describe('FeaturedOffersSection', () => {
