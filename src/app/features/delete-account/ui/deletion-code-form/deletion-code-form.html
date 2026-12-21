@@ -1,0 +1,77 @@
+<section
+  aria-labelledby="deletion-code-heading"
+  class="flex flex-col gap-6 rounded-2xl border border-legal-line bg-white p-6 shadow-xs sm:p-8"
+>
+  <header class="flex flex-col border-b border-legal-line pb-4">
+    <h2 id="deletion-code-heading" class="text-xl leading-[30px] font-bold text-legal-heading">
+      تأكيد ملكية الحساب
+    </h2>
+    <p class="text-sm leading-6 text-legal-body">
+      أدخل رمز التحقق المرسل إلى
+      <bdi class="font-bold break-all">{{ email() }}</bdi>
+    </p>
+  </header>
+
+  <form (submit)="submit($event)" novalidate class="flex flex-col gap-6">
+    <div class="flex flex-col gap-1">
+      <label for="delete-code" class="text-[15px] leading-[22px] font-bold text-legal-heading">
+        رمز التحقق <span aria-hidden="true" class="text-danger">*</span>
+      </label>
+      <input
+        #codeInput
+        id="delete-code"
+        type="text"
+        dir="ltr"
+        [formControl]="code"
+        autocomplete="one-time-code"
+        inputmode="numeric"
+        aria-required="true"
+        [attr.aria-invalid]="hasCodeError() ? true : null"
+        [attr.aria-describedby]="hasCodeError() ? 'delete-code-error' : null"
+        class="h-[54px] rounded-xl border border-legal-line bg-white px-4 text-center text-xl tracking-[0.4em] text-legal-heading outline-none focus:border-primary aria-invalid:border-danger"
+      />
+      @if (hasCodeError()) {
+        <p id="delete-code-error" class="text-sm leading-6 text-danger">
+          يرجى إدخال رمز التحقق المكوّن من 6 أرقام.
+        </p>
+      }
+    </div>
+
+    @if (errorMessage(); as message) {
+      <p
+        role="alert"
+        class="rounded-xl border border-danger/30 bg-danger-tint p-4 text-[15px] leading-7 text-danger-ink"
+      >
+        {{ message }}
+      </p>
+    }
+
+    <button
+      type="submit"
+      [disabled]="isSubmitting()"
+      [attr.aria-busy]="isSubmitting()"
+      class="flex h-[50px] w-full items-center justify-center rounded-xl bg-danger px-6 text-[15px] leading-[22px] font-bold text-white shadow-xs transition-colors hover:bg-danger/90 disabled:cursor-wait disabled:opacity-70"
+    >
+      تأكيد حذف الحساب
+    </button>
+
+    <div class="flex flex-wrap justify-between gap-4 text-sm leading-6 font-medium text-legal-link">
+      <button
+        type="button"
+        [disabled]="isSubmitting()"
+        (click)="resendRequested.emit()"
+        class="cursor-pointer underline disabled:cursor-wait disabled:opacity-70"
+      >
+        إعادة إرسال الرمز
+      </button>
+      <button
+        type="button"
+        [disabled]="isSubmitting()"
+        (click)="editRequested.emit()"
+        class="cursor-pointer underline disabled:cursor-wait disabled:opacity-70"
+      >
+        تعديل البيانات
+      </button>
+    </div>
+  </form>
+</section>

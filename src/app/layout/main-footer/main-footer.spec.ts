@@ -67,4 +67,10 @@ describe('MainFooter', () => {
     expect(linkWithText(element, 'الأماكن')?.getAttribute('href')).toBe('/#places');
     expect(linkWithText(element, 'من نحن')?.getAttribute('href')).toBe('/#why-us');
   });
+
+  it('links to the privacy policy page', async () => {
+    const element = await renderFooter();
+
+    expect(linkWithText(element, 'سياسة الخصوصية')?.getAttribute('href')).toBe('/privacy-policy');
+  });
 });

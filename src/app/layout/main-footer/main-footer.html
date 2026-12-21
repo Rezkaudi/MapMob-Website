@@ -63,7 +63,7 @@
                 <span>{{ link.label }}</span>
               } @else {
                 <a
-                  routerLink="/"
+                  [routerLink]="link.path ?? '/'"
                   [fragment]="link.fragment ?? undefined"
                   class="rounded transition-colors hover:text-white"
                   >{{ link.label }}</a

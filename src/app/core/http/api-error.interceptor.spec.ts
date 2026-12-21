@@ -3,9 +3,13 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { TestBed } from '@angular/core/testing';
 import { firstValueFrom } from 'rxjs';
 import { ApiError } from './api-error';
-import { SERVER_UNREACHABLE_MESSAGE, apiErrorInterceptor } from './api-error.interceptor';
+import {
+  SERVER_UNREACHABLE_MESSAGE,
+  TOO_MANY_ATTEMPTS_MESSAGE,
+  apiErrorInterceptor,
+} from './api-error.interceptor';
 
-const URL = 'https://api.test/api/account-deletion-requests';
+const URL = 'https://api.test/api/delete-account/request';
 
 describe('apiErrorInterceptor', () => {
   let httpClient: HttpClient;
@@ -51,10 +55,20 @@ describe('apiErrorInterceptor', () => {
     http
       .expectOne(URL)
       .flush(
-        { message: 'The route api/account-deletion-requests could not be found.' },
+        { message: 'The route api/delete-account/request could not be found.' },
         { status: 404, statusText: 'Not Found' },
       );
 
     expect(((await response) as ApiError).message).toBe(SERVER_UNREACHABLE_MESSAGE);
+  });
+
+  it('explains in Arabic that the person tried too many times', async () => {
+    const response = firstValueFrom(httpClient.post(URL, {})).catch((error: unknown) => error);
+
+    http
+      .expectOne(URL)
+      .flush({ message: 'Too Many Attempts.' }, { status: 429, statusText: 'Too Many Requests' });
+
+    expect(((await response) as ApiError).message).toBe(TOO_MANY_ATTEMPTS_MESSAGE);
   });
 });

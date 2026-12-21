@@ -34,6 +34,15 @@ describe('DeleteAccountPage', () => {
     findButton(element, 'تقديم طلب حذف الحساب').click();
   }
 
+  function enterCode(element: HTMLElement): void {
+    const input = element.querySelector<HTMLInputElement>('#delete-code');
+    if (input) {
+      input.value = '123456';
+      input.dispatchEvent(new Event('input'));
+    }
+    findButton(element, 'تأكيد حذف الحساب').click();
+  }
+
   beforeEach(() => {
     repository = new FakeAccountDeletionRepository();
   });
@@ -46,16 +55,42 @@ describe('DeleteAccountPage', () => {
     expect(element.querySelector('a[href="/privacy-policy"]')).not.toBeNull();
   });
 
-  it('confirms that the request was received', async () => {
+  it('asks for the emailed code after the details are sent', async () => {
     const { fixture, element } = await renderPage();
 
     fillAndSubmit(element);
     await fixture.whenStable();
 
     expect(repository.sentRequests.length).toBe(1);
-    expect(element.querySelector('[role="status"]')?.textContent).toContain(
-      'تم استلام طلب حذف حسابك',
-    );
+    expect(repository.confirmations).toEqual([]);
+    expect(element.textContent).toContain('samer@example.com');
+    expect(element.querySelector('#delete-code')).not.toBeNull();
+  });
+
+  it('says that the account is deleted after the code is accepted', async () => {
+    const { fixture, element } = await renderPage();
+    fillAndSubmit(element);
+    await fixture.whenStable();
+
+    enterCode(element);
+    await fixture.whenStable();
+
+    expect(repository.confirmations.length).toBe(1);
+    expect(element.querySelector('[role="status"]')?.textContent).toContain('تم حذف حسابك');
     expect(element.querySelector('form')).toBeNull();
+  });
+
+  it('keeps the typed details when the person goes back to edit them', async () => {
+    const { fixture, element } = await renderPage();
+    fillAndSubmit(element);
+    await fixture.whenStable();
+
+    findButton(element, 'تعديل البيانات').click();
+    await fixture.whenStable();
+
+    expect(element.querySelector('#delete-code')).toBeNull();
+    expect(element.querySelector<HTMLInputElement>('#delete-email')?.value).toBe(
+      'samer@example.com',
+    );
   });
 });

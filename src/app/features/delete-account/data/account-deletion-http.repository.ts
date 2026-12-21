@@ -4,28 +4,38 @@ import { Observable, map } from 'rxjs';
 import { API_BASE_URL } from '../../../core/config/api-base-url';
 import { AccountDeletionRequest } from '../models/account-deletion-request';
 import { AccountDeletionRepository } from './account-deletion.repository';
-import { LiveAccountDeletionRequest } from './live-account-deletion-request';
+import { LiveDeletionCodeRequest } from './live-deletion-code-request';
+import { LiveDeletionConfirmation } from './live-deletion-confirmation';
 
-/** Planned endpoint: the backend does not have it yet, so until then every submit shows the error. */
-const DELETION_REQUESTS_PATH = '/api/account-deletion-requests';
+const DELETE_ACCOUNT_PATH = '/api/delete-account';
 
+// The server has no field for the deletion reason yet, so it is not sent.
 @Injectable()
 export class AccountDeletionHttpRepository implements AccountDeletionRepository {
   private readonly httpClient = inject(HttpClient);
-  private readonly requestsUrl = `${inject(API_BASE_URL)}${DELETION_REQUESTS_PATH}`;
+  private readonly deleteAccountUrl = `${inject(API_BASE_URL)}${DELETE_ACCOUNT_PATH}`;
 
-  requestDeletion(request: AccountDeletionRequest): Observable<void> {
+  requestCode(request: AccountDeletionRequest): Observable<void> {
+    const body: LiveDeletionCodeRequest = { ...toLiveAccount(request), channel: 'email' };
+    return this.post('request', body);
+  }
+
+  confirmDeletion(request: AccountDeletionRequest, code: string): Observable<void> {
+    const body: LiveDeletionConfirmation = {
+      ...toLiveAccount(request),
+      otp: code,
+      confirmation: true,
+    };
+    return this.post('confirm', body);
+  }
+
+  private post(action: string, body: object): Observable<void> {
     return this.httpClient
-      .post<unknown>(this.requestsUrl, toLiveRequest(request))
+      .post<unknown>(`${this.deleteAccountUrl}/${action}`, body)
       .pipe(map(() => undefined));
   }
 }
 
-function toLiveRequest(request: AccountDeletionRequest): LiveAccountDeletionRequest {
-  return {
-    full_name: request.fullName,
-    email: request.email,
-    phone: request.phoneNumber,
-    reason: request.reason,
-  };
+function toLiveAccount(request: AccountDeletionRequest) {
+  return { name: request.fullName, email: request.email, phone: request.phoneNumber };
 }

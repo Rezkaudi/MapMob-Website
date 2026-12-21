@@ -25,20 +25,35 @@ describe('AccountDeletionHttpRepository', () => {
 
   afterEach(() => http.verify());
 
-  it('posts the request in the shape the server expects', async () => {
-    const done = firstValueFrom(
-      repository.requestDeletion(buildDeletionRequest({ reason: 'لدي حساب آخر' })),
-    );
+  it('asks the server to email a code to the account owner', async () => {
+    const done = firstValueFrom(repository.requestCode(buildDeletionRequest()));
 
-    const call = http.expectOne('https://api.test/api/account-deletion-requests');
+    const call = http.expectOne('https://api.test/api/delete-account/request');
     expect(call.request.method).toBe('POST');
     expect(call.request.body).toEqual({
-      full_name: 'سامر أحمد',
+      name: 'سامر أحمد',
       email: 'samer@example.com',
       phone: '+963945678899',
-      reason: 'لدي حساب آخر',
+      channel: 'email',
     });
-    call.flush({ message: 'ok', data: null });
+    call.flush({ message: 'ok' });
+
+    await expect(done).resolves.toBeUndefined();
+  });
+
+  it('confirms the deletion with the code', async () => {
+    const done = firstValueFrom(repository.confirmDeletion(buildDeletionRequest(), '123456'));
+
+    const call = http.expectOne('https://api.test/api/delete-account/confirm');
+    expect(call.request.method).toBe('POST');
+    expect(call.request.body).toEqual({
+      name: 'سامر أحمد',
+      email: 'samer@example.com',
+      phone: '+963945678899',
+      otp: '123456',
+      confirmation: true,
+    });
+    call.flush({ message: 'ok' });
 
     await expect(done).resolves.toBeUndefined();
   });

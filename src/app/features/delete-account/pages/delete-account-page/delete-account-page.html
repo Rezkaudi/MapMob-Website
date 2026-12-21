@@ -1,24 +1,35 @@
 <app-delete-account-header />
 
 <div class="mx-auto flex w-[min(100%-2.5rem,720px)] flex-col gap-8 py-12">
-  @if (store.hasSucceeded()) {
+  @if (store.step() === 'done') {
     <section
       role="status"
       class="flex flex-col gap-2 rounded-2xl border border-legal-line bg-white p-6 shadow-xs sm:p-8"
     >
-      <h2 class="text-xl leading-[30px] font-bold text-legal-heading">تم استلام طلب حذف حسابك</h2>
+      <h2 class="text-xl leading-[30px] font-bold text-legal-heading">تم حذف حسابك</h2>
       <p class="text-[15px] leading-7 text-legal-body">
-        سنراجع طلبك ونتحقق من ملكية الحساب، ثم نعلمك عند اكتمال عملية الحذف.
+        تم حذف الحساب والبيانات المرتبطة به بنجاح.
       </p>
     </section>
   } @else {
     <app-account-deletion-form
+      [hidden]="store.step() !== 'details'"
       [reasons]="reasons"
       [dialCodes]="dialCodes"
       [isSubmitting]="store.isSubmitting()"
       [errorMessage]="store.errorMessage()"
-      (submitted)="store.submitRequest($event)"
+      (submitted)="store.requestCode($event)"
     />
+    @if (store.step() === 'code') {
+      <app-deletion-code-form
+        [email]="store.email()"
+        [isSubmitting]="store.isSubmitting()"
+        [errorMessage]="store.errorMessage()"
+        (confirmed)="store.confirmDeletion($event)"
+        (resendRequested)="store.resendCode()"
+        (editRequested)="store.editDetails()"
+      />
+    }
   }
   <app-deletion-steps />
   <app-privacy-policy-link-card />
