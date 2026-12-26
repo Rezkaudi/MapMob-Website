@@ -7,5 +7,5 @@ export interface ContactDetails {
 }
 
 export const CONTACT_DETAILS = new InjectionToken<ContactDetails>('CONTACT_DETAILS', {
-  factory: () => ({ phone: '0945678899', email: 'mabmob@gmail.com', address: 'سوريا،طرطوس' }),
+  factory: () => ({ phone: '0991810939', email: 'info@coreipro.com', address: 'سوريا،طرطوس' }),
 });

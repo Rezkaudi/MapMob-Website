@@ -39,9 +39,9 @@ describe('MainFooter', () => {
   it('lets people call and email MapMob', async () => {
     const element = await renderFooter();
 
-    expect(linkWithText(element, '0945678899')?.getAttribute('href')).toBe('tel:0945678899');
-    expect(linkWithText(element, 'mabmob@gmail.com')?.getAttribute('href')).toBe(
-      'mailto:mabmob@gmail.com',
+    expect(linkWithText(element, '0991810939')?.getAttribute('href')).toBe('tel:0991810939');
+    expect(linkWithText(element, 'info@coreipro.com')?.getAttribute('href')).toBe(
+      'mailto:info@coreipro.com',
     );
   });
 
